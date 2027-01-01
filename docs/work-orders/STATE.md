@@ -40,7 +40,7 @@
 | L-10f | Blocked by inputs or dependencies |
 | L-10g | Blocked by inputs or dependencies |
 | L-10h | Blocked by inputs or dependencies |
-| L-10i | Blocked by inputs or dependencies |
+| L-10i | [Interwar Albania](interwar-albania-review.md) on a5ade6b. Four sources and a Tirana link. Other diplomatic missions remain open. |
 | L-10j | Blocked by inputs or dependencies |
 | L-10k | Blocked by inputs or dependencies |
 | L-10l | Blocked by inputs or dependencies |
