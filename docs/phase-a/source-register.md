@@ -10,6 +10,6 @@ The local files are research leads. Check the article revision and licence befor
 | 4 | [Article](https://en.wikipedia.org/api/rest_v1/page/summary/Taulantii) | CC BY-SA 4.0 | Background lead |
 | 5 | [Article](https://en.wikipedia.org/api/rest_v1/page/summary/Apollonia_(Illyria)) | CC BY-SA 4.0 | Place study |
 | 6 | [Article](https://en.wikipedia.org/api/rest_v1/page/summary/Butrint) | CC BY-SA 4.0 | Place study |
-| 7 | [Article](https://en.wikipedia.org/wiki/Amphitheatre_of_Durr%C3%ABs) | unknown | Internal review only |
-| 8 | [Article](https://en.wikipedia.org/wiki/Gentius) | unknown | Background lead |
-| 9 | [Article](https://en.wikipedia.org/wiki/Selc%C3%AB_e_Poshtme) | unknown | Background lead |
+| 7 | [Article](https://en.wikipedia.org/wiki/Amphitheatre_of_Durr%C3%ABs) | CC BY-SA 4.0 (declared) | Internal review only |
+| 8 | [Article](https://en.wikipedia.org/wiki/Gentius) | CC BY-SA 4.0 (declared) | Background lead |
+| 9 | [Article](https://en.wikipedia.org/wiki/Selc%C3%AB_e_Poshtme) | CC BY-SA 4.0 (declared) | Background lead |
