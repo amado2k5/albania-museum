@@ -132,7 +132,8 @@ export default {
     page('/city-histories/', 'City histories', h`<h1>City histories</h1>
       <p>Read the administrative record of a county seat and the evidence for its location.</p>
       <ul>${seats.map(r => h`<li><a href="${cityUrl(r)}">${r.label}</a></li>`)}</ul>
-      <h2>Administrative changes</h2>${links(ctx.records('period'))}`, 'city-index')
+      <h2>Administrative changes</h2>${links(ctx.records('period').filter(r => r.kind === 'chapter'))}
+      <h2>Historical periods</h2>${links(ctx.records('period').filter(r => r.kind === 'period'))}`, 'city-index')
     for (const seat of seats) {
       const county = countyOf(seat)
       const text = h`<p>${link(seat)} is the seat of ${county ? link(county) : 'its county'}.</p>

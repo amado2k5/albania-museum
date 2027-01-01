@@ -1,5 +1,11 @@
 {
   "kinds": {
+    "period": {
+      "period": [
+        "historical period",
+        "historical periods"
+      ]
+    },
     "place": {
       "county": [
         "county",
