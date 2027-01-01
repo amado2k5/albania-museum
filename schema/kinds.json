@@ -1,0 +1,10 @@
+{
+  "kinds": {
+    "place": {
+      "county": [
+        "county",
+        "counties"
+      ]
+    }
+  }
+}
