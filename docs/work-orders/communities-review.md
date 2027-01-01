@@ -26,8 +26,6 @@ For 84–87 the local README.md preserves research leads. No underlying source s
 
 ## Review scope
 
-Checkout aafae3f199a70a954abf4d5b28f63d73e9519187. L09 is recorded complete at 7a7432c. L30 awaits final review. Queue 82–87 comprises six of 150 questions in groundwork/gap-queue.md, lines 87–92. The ten-row local-research.jsonl includes four community histories, two legal sources and four catalogue inputs. Its SHA-256 is 438b03ab254ea67601980c70cef5379667a42042097e2c6645379d7415c9f14d. The queue SHA-256 is 41a5a98a944c564557fac4a0933745e882c50e3056706f2b331be8c6a3a08bfd.
-
-
+The comparison draft used revision `aafae3f199a70a954abf4d5b28f63d73e9519187`. L09 is recorded complete at 7a7432c. The comparison draft was checked again against the four saved histories before integration. Queue 82–87 comprises six of 150 questions in groundwork/gap-queue.md, lines 87–92. The ten-row local-research.jsonl includes four community histories, two legal sources and four catalogue inputs. Its SHA-256 is 438b03ab254ea67601980c70cef5379667a42042097e2c6645379d7415c9f14d. The queue SHA-256 is 41a5a98a944c564557fac4a0933745e882c50e3056706f2b331be8c6a3a08bfd.
 
 The second reader reviewed the final topic record with SHA-256 `fa19f12bbb86d0a8ed9f13c28fc6cfaca3afe84711bd8ebb8f8731c7eea85eeb`. The place list remains available through the page navigation.
