@@ -390,6 +390,16 @@
         ]
       ],
       "terms": "© QSHA. Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-durres-municipality",
+      "kind": "document",
+      "label": "Municipality of Durrës · What to visit in Durrës",
+      "url": "https://durres.gov.al/cfare-te-vizitosh-ne-durres/",
+      "publisher": "Municipality of Durrës",
+      "lic": "read-only",
+      "desc": "Opening paragraph · Epidamnus and the foundation date, around 627 BCE",
+      "terms": "Citation only. The museum uses original prose."
     }
   ]
 }

@@ -34,7 +34,7 @@
 | L-81 | Blocked by inputs or dependencies |
 | L-10a | Blocked by inputs or dependencies |
 | L-10b | Blocked by inputs or dependencies |
-| L-10c | Blocked by inputs or dependencies |
+| L-10c | [Adriatic cities](adriatic-review.md) on e001e97. Six sources and six linked records. Exact construction year open. |
 | L-10d | Blocked by inputs or dependencies |
 | L-10e | Blocked by inputs or dependencies |
 | L-10f | Blocked by inputs or dependencies |
