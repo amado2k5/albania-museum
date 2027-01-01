@@ -17,3 +17,16 @@ The [agency description](https://akt.gov.al/atraksionet/amfiteatri-durres/) iden
 ## Routes
 
 The records at /place/apollonia/ and /place/butrint/ link to each other for comparison. The amphitheatre has its own route at /place/durres-amphitheatre/. Each entry links back to the place index and the home page. The three records preserve the original names and source links. No travel segment connects the two cities.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53203568859) passed on `83e53836a5beba51aba8caa8f21ae28f6e35b0ec`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+248 pages, 819 files, 0.6 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
