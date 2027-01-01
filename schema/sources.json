@@ -450,6 +450,26 @@
       "lic": "read-only",
       "desc": "Selia e Shenjtë, 24 August 2024 · title and paragraphs beginning “Në këto ditë të pelegrinazhit” and “Gjatë gjithë këtyre ditëve”",
       "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-harrold-konispol",
+      "label": "Harrold, Russell and Wickens · The Mesolithic of Konispol Cave, Albania",
+      "url": "https://doi.org/10.3406/iliri.2016.2514",
+      "publisher": "Institute of Archaeology",
+      "desc": "Iliria 40 (2016), p. 8, fig. 1 and The site · p. 9, The mesolithic units · p. 11, local chert · p. 26, Conclusion",
+      "kind": "document",
+      "lic": "read-only",
+      "terms": "Institute of Archaeology · Copyright 2017. Citation only. Original summary."
+    },
+    {
+      "id": "source/al-dunavec-revisited",
+      "label": "Mirco Brunner and colleagues · Dunavec revisited",
+      "url": "https://doi.org/10.15184/aqy.2025.62",
+      "publisher": "Cambridge University Press on behalf of Antiquity Publications Ltd",
+      "desc": "Antiquity 99 (2025), p. 638, Abstract · pp. 650–651, Discussion and Conclusion",
+      "kind": "document",
+      "lic": "cc-by",
+      "terms": "Mirco Brunner, Adrian Anastasi, Krist Anastasi, Andrej Maczkowski, Matthias Bolliger, Martin Hinz, Sönke Szidat, Ilir Gjipali and Albert Hafner · Antiquity 99 (2025), pp. 638–654 · Cambridge University Press on behalf of Antiquity Publications Ltd · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · Original summary."
     }
   ]
 }
