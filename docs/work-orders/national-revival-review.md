@@ -20,3 +20,7 @@ node .engine/bin/museum.ts build
 node .engine/bin/museum.ts check:built
 All 21 checks passed.
 ```
+
+## Wording review
+
+A second reading of La Rocca’s article identified the dates of the two poems. The page now gives the dates of the works without assigning publication dates.
