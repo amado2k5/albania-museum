@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Albania |
-| Needs | L-50, L-51, L-52, L-53, L-54, L-55, L-60, L-61, L-62, L-63, L-64 |
+| Needs | L-10a, L-10b, L-10c, L-10d, L-10e, L-10f, L-10g, L-10h, L-10i, L-10j, L-10k, L-10l, L-10m, L-20a, L-20b, L-20c, L-20d, L-20e, L-20f, L-20g, L-20h, L-20i, L-20j, L-20k, L-20l, L-30, L-31, L-40, L-41, L-50, L-51, L-52, L-53, L-54, L-55, L-60, L-61, L-62, L-63, L-64 |
 | May run beside | none |
 | Model | Codex |
 | Size | See the input counts and completion test below |

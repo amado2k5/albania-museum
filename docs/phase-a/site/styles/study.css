@@ -42,6 +42,22 @@ body {
 }
 main { max-width: 64rem; margin: auto; padding: 0 5vw; }
 header { padding-block: 1.8rem 2rem; }
+.wide-menu { display: none; }
+.phone-menu { margin-block-start: 1rem; }
+.phone-menu nav { align-items: flex-start; flex-direction: column; gap: .25rem; }
+.phone-menu nav a { min-height: 44px; box-sizing: border-box; }
+footer { flex-wrap: wrap; }
+.service { display: grid; gap: 1.5rem; align-items: start; }
+.service h2 { position: static; font-size: 1.74rem; }
+.service p:first-child { margin-top: 0; }
+.service p:last-child { margin-bottom: 0; }
+.giving { padding-inline-start: 1.4rem; }
+.giving a { display: inline-block; padding-block: .4rem; }
+@media (min-width: 48rem) {
+  .wide-menu { display: flex; margin-block-start: 1.5rem; }
+  .phone-menu { display: none; }
+  .service { grid-template-columns: 1fr 2fr; }
+}
 .mast, nav, button, summary, footer, .date, .skip { font: .9rem/1.55 var(--labels); }
 .mast, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.6rem; }
 .mast { justify-content: space-between; }
@@ -90,6 +106,6 @@ footer { border-block-start: 1px solid var(--rule); padding-block: 1.4rem 3rem; 
 @media print {
   article { display: block; break-inside: avoid; }
   h2 { position: static; }
-  nav, button, footer, .skip { display: none; }
+  nav, button, footer, .skip, .phone-menu { display: none; }
   details:not([open]) > :not(summary) { display: block; }
 }
