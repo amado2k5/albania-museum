@@ -27,3 +27,16 @@ The 1198 privilege and the 1501 capture frame the examples at Durrës. The selec
 
 
 The three works supply citations only. The visitor text uses original summaries.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53219508987) passed on `ba2a952dc1973a5b12e33567ee20bd30ebe956f6`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+272 pages, 902 files, 0.6 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
