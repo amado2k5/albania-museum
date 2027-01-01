@@ -38,7 +38,7 @@
 | L-10d | Blocked by inputs or dependencies |
 | L-10e | Blocked by inputs or dependencies |
 | L-10f | Blocked by inputs or dependencies |
-| L-10g | Blocked by inputs or dependencies |
+| L-10g | [The national revival](national-revival-review.md) on 8280b46. Four people, four references. The history of local schools remains open. |
 | L-10h | Blocked by inputs or dependencies |
 | L-10i | [Interwar Albania](interwar-albania-review.md) on a5ade6b. Four sources and a Tirana link. Other diplomatic missions remain open. |
 | L-10j | [Occupation and resistance](occupation-and-resistance-review.md) on 2ed3eec. Two sources, two city links. Casualty totals remain open. |
