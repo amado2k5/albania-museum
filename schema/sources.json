@@ -470,6 +470,46 @@
       "kind": "document",
       "lic": "cc-by",
       "terms": "Mirco Brunner, Adrian Anastasi, Krist Anastasi, Andrej Maczkowski, Matthias Bolliger, Martin Hinz, Sönke Szidat, Ilir Gjipali and Albert Hafner · Antiquity 99 (2025), pp. 638–654 · Cambridge University Press on behalf of Antiquity Publications Ltd · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · Original summary."
+    },
+    {
+      "id": "source/al-justice-lushnje",
+      "kind": "document",
+      "label": "Ministry of Justice · Building the justice administration, 1920–1924",
+      "url": "https://www.drejtesia.gov.al/en/ndertimi-dhe-konsolidimi-i-administrates-se-drejtesise-1920-1924/",
+      "publisher": "Ministry of Justice of Albania",
+      "lic": "read-only",
+      "desc": "Opening paragraph · January 1920 Congress of Lushnjë and choice of Tirana",
+      "terms": "Citation only. Original summary."
+    },
+    {
+      "id": "source/al-state-albania",
+      "kind": "document",
+      "label": "Office of the Historian · Albania",
+      "url": "https://history.state.gov/countries/albania",
+      "publisher": "U.S. Department of State",
+      "lic": "read-only",
+      "desc": "Diplomatic Relations · Establishment, 1922 · End of relations and closure of the legation, 1939",
+      "terms": "Citation only. Original summary."
+    },
+    {
+      "id": "source/al-ata-liberation",
+      "kind": "document",
+      "label": "Albanian Telegraphic Agency · Liberation Day",
+      "url": "https://ata.gov.al/2026/11/29/29-nentori-dita-e-clirimit/",
+      "publisher": "Albanian Telegraphic Agency",
+      "lic": "read-only",
+      "desc": "29 November 2026 · paragraph beginning “Rruga drejt çlirimit” · invasion on 7 April 1939",
+      "terms": "Citation only. Original summary."
+    },
+    {
+      "id": "source/al-frus-1939-333",
+      "kind": "document",
+      "label": "U.S. minister in Tirana · Telegram of 8 April 1939",
+      "url": "https://history.state.gov/historicaldocuments/frus1939v02/d333",
+      "publisher": "U.S. Department of State",
+      "lic": "read-only",
+      "desc": "Foreign Relations of the United States, 1939, vol. II, document 333, p. 380 · telegram 765.75/445, no. 27, opening paragraph",
+      "terms": "Citation only. Original summary."
     }
   ]
 }
