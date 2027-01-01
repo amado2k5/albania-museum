@@ -22,7 +22,7 @@ The object pages are /object/met-159200/, /object/met-159203/ and /object/met-15
 node .engine/bin/museum.ts check
 All 43 checks passed.
 node .engine/bin/museum.ts build
-framed pages, 0 tension cards (7 ms)
+248 pages, 803 files, 0.4 s
 node .engine/bin/museum.ts check:built
 All 21 checks passed.
 ```
