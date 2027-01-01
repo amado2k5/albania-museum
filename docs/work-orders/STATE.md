@@ -20,7 +20,7 @@
 | L-51 | Blocked by inputs or dependencies |
 | L-52 | Blocked by inputs or dependencies |
 | L-53 | Blocked by inputs or dependencies |
-| L-54 | Blocked by inputs or dependencies |
+| L-54 | [Mount Tomorr](mount-tomorr-review.md) on 6d453d4. Two accounts from one institution. The memorial and pilgrimage are described separately. |
 | L-55 | Blocked by inputs or dependencies |
 | L-60 | Blocked by inputs or dependencies |
 | L-61 | [Search](search-review.md) on 805ecec. 200 queries, 138 destinations. All expected labels and routes matched. |
