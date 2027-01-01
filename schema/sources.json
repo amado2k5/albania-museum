@@ -400,6 +400,36 @@
       "lic": "read-only",
       "desc": "Opening paragraph · Epidamnus and the foundation date, around 627 BCE",
       "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-bektashi-history",
+      "kind": "document",
+      "label": "Bektashi World Headquarters · Organisation in Albania",
+      "url": "https://kryegjyshataboterorebektashiane.org/pak-histori-i-organizmimit-te-bektashizmit-ne-shqiperi/",
+      "publisher": "Bektashi World Headquarters",
+      "lic": "read-only",
+      "desc": "Paragraph beginning “Naim Frashëri” · “Kongresin e parë bektashian” (14–17 January 1921), council at Sukë, and “Në Kongresin e Dytë bektashian” (July 1924)",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-bektashi-museum",
+      "kind": "document",
+      "label": "Bektashi World Headquarters · The Bektashee Museum",
+      "url": "https://kryegjyshataboterorebektashiane.org/en/the-bektashee-museum/",
+      "publisher": "Bektashi World Headquarters",
+      "lic": "read-only",
+      "desc": "Opening paragraph · museum inauguration, 7 September 2015, “World Bektashee Seat in Tirana”, “Prishta Congress”, “six seats” and “Tomorr mountain”",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-kmsh-history",
+      "kind": "document",
+      "label": "Muslim Community of Albania · Institutional history",
+      "url": "https://www.kmsh.al/al/komuniteti-mysliman-i-shqiperise/historiku",
+      "publisher": "Muslim Community of Albania",
+      "lic": "read-only",
+      "desc": "Albanian history · “Shpallja e pavarësisë”, “Gjyqi i Naltë i Sheriatit u dërgon”, “Në përfundim të punimeve”, “Kongresi hartoi Statutin”, “Administrata e Komunitetit” (notes 5–8), “Pas 23 viteve”, “Hapi i parë në ringritjen” and “Shumë prej xhamive”",
+      "terms": "All rights reserved. Citation only. The museum uses original prose."
     }
   ]
 }

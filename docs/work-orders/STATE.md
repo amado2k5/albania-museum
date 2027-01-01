@@ -12,7 +12,7 @@
 | L-07 | [Site comparison](routes-review.md) on cacdf2f. Two linked places, zero documented travel segments. |
 | L-08 | [Library review](library-review.md) on 0995546. Two documents, 211 pages and eight locators. The article-number differences remain open. |
 | L-09 | [Gap review](gap-review.md) on 7a7432c. All 150 subjects checked. Each has an open question. |
-| L-30 | Blocked by inputs or dependencies |
+| L-30 | [Communities](communities-review.md) on 8633121. Three citations, six places. Local accounts and the transfer date remain open. |
 | L-31 | [Language and script](language-review.md) on 3d4dbd6. Four spelling tests and the separate Scodra entry passed. Questions 80–81 remain open. |
 | L-40 | [City histories](city-histories-review.md) on 8c01dc6. Two city accounts, three site routes. Durrës study rights remain open. |
 | L-41 | [Clothing](clothing-review.md) on aa3ea20. Three object links and credit lines checked. Towns remain unknown. |
