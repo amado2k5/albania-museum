@@ -7,7 +7,7 @@
 | L-02 | [Gazetteer review](gazetteer-review.md) on 3cd4418. 100 priority settlements, 3 archaeological sites and 12 counties. Selected import verified. Full harvest pending. |
 | L-03 | [Parent review](parent-records-review.md) on 161f2b7, export dd36d8908e1. 12 people and 44 sources, 30 pending links. |
 | L-04 | [Historical names](historical-names-review.md) on 1ae417d. 17 decisions, 2 new records. The dynasty and exact accession year remain open. |
-| L-05 | Blocked by inputs or dependencies |
+| L-05 | [Catalogue review](catalogue-review.md) on bac5213. Three Met records checked twice and imported. Towns remain unknown. |
 | L-06 | Blocked by inputs or dependencies |
 | L-07 | Blocked by inputs or dependencies |
 | L-08 | Blocked by inputs or dependencies |

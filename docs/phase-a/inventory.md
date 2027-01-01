@@ -8,4 +8,4 @@
 | Gentius and Scodra | Gap 8, ruler and capital | Check names and dates against independent evidence. |
 | Selcë e Poshtme | Gap 9, tombs | Obtain catalogue records before describing individual finds. |
 
-The study uses three place entries. No object records, portraits, media files or historical boundaries have been added.
+The study compares three archaeological sites and three garments held by the Metropolitan Museum of Art. The [catalogue review](../work-orders/catalogue-review.md) records the accession numbers and source checks. The clothing entries are text only.
