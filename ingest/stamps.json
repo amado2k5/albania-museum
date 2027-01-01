@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "about": "The inputs on which each step of ingest/order.json last ran. Written by \"museum ingest\"; never by hand.",
+ "steps": [
+  {
+   "name": "priority-places",
+   "inputs": "59b996331b04f76a21e87c3efb6cc671a5062a92c0ea47fb11ba3f975dd95077",
+   "after": ""
+  }
+ ]
+}

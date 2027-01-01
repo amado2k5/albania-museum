@@ -1,5 +1,5 @@
 {
-  "about": "Sources for the county, settlement and garment records.",
+  "about": "Sources for the county, settlement, archaeological site and garment records.",
   "sources": [
     {
       "id": "source/al-geonames-berat",
@@ -190,6 +190,106 @@
       "lic": "cc0",
       "desc": "Object 159205 · title, date, medium, place of manufacture, accession number, repository and credit line",
       "terms": "The Metropolitan Museum of Art · CC0 1.0 for Open Access catalogue data"
+    },
+    {
+      "id": "source/al-vici-2109",
+      "kind": "gazetteer",
+      "label": "Vici.org · Apollonia",
+      "url": "https://vici.org/vici/2109/",
+      "publisher": "Vici.org",
+      "lic": "cc0",
+      "desc": "Apollonia (Iliria), Kryegjatë · Location",
+      "terms": "R.J.J. Voorburg (2022) · Vici.org · CC0 1.0 for location data"
+    },
+    {
+      "id": "source/al-akt-apollonia",
+      "kind": "document",
+      "label": "National Tourism Agency · Apollonia",
+      "url": "https://akt.gov.al/en/archaeological-site/apollonia/",
+      "publisher": "National Tourism Agency of Albania",
+      "lic": "read-only",
+      "desc": "Apollonia · archaeological site description",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-geonames-buthrotum",
+      "kind": "gazetteer",
+      "label": "GeoNames · Buthrotum",
+      "url": "https://www.geonames.org/363394/butrint.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "Buthrotum · feature code ANS, revision 9",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-akt-butrint",
+      "kind": "document",
+      "label": "National Tourism Agency · Butrint",
+      "url": "https://akt.gov.al/en/archaeological-site/butrint/",
+      "publisher": "National Tourism Agency of Albania",
+      "lic": "read-only",
+      "desc": "Butrint · archaeological site description",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-vici-4130",
+      "kind": "gazetteer",
+      "label": "Vici.org · Amphitheatre of Durrës",
+      "url": "https://vici.org/vici/4130/",
+      "publisher": "Vici.org",
+      "lic": "cc0",
+      "desc": "Amphitheatre Dyrrhachium, Durrës · Location",
+      "terms": "R.J.J. Voorburg (2022) · Vici.org · CC0 1.0 for location data"
+    },
+    {
+      "id": "source/al-akt-durres-amphitheatre",
+      "kind": "document",
+      "label": "National Tourism Agency · Amphitheatre of Durrës",
+      "url": "https://akt.gov.al/atraksionet/amfiteatri-durres/",
+      "publisher": "National Tourism Agency of Albania",
+      "lic": "read-only",
+      "desc": "Amphitheatre of Durrës · archaeological site description",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-wikidata-q505703",
+      "kind": "dataset",
+      "label": "Wikidata · Q505703",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q505703.json?revision=2577778243",
+      "publisher": "Wikidata",
+      "lic": "cc0",
+      "desc": "Revision 2577778243 · Albanian label",
+      "terms": "Wikidata · CC0 1.0 for structured data"
+    },
+    {
+      "id": "source/al-wikidata-q188694",
+      "kind": "dataset",
+      "label": "Wikidata · Q188694",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q188694.json?revision=2558309558",
+      "publisher": "Wikidata",
+      "lic": "cc0",
+      "desc": "Revision 2558309558 · Albanian label",
+      "terms": "Wikidata · CC0 1.0 for structured data"
+    },
+    {
+      "id": "source/al-wikidata-q779868",
+      "kind": "dataset",
+      "label": "Wikidata · Q779868",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q779868.json?revision=2491551653",
+      "publisher": "Wikidata",
+      "lic": "cc0",
+      "desc": "Revision 2491551653 · Albanian label",
+      "terms": "Wikidata · CC0 1.0 for structured data"
+    },
+    {
+      "id": "source/wikidata",
+      "kind": "dataset",
+      "label": "Wikidata",
+      "desc": "Albanian place labels, identifiers and coordinates from the settlement query of 1 January 2027.",
+      "lic": "cc0",
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikimedia Foundation",
+      "terms": "Wikidata structured data · CC0 1.0"
     }
   ]
 }
