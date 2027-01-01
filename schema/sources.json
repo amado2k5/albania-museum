@@ -300,6 +300,56 @@
       "terms": "CC BY-SA 4.0",
       "url": "https://islam.museum/",
       "publisher": "islam.museum"
+    },
+    {
+      "id": "source/al-shehi-scodra",
+      "label": "Eduard Shehi · Terra sigillata en Illyrie méridionale et en Chaonie",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/d1fdb327-dfed-4968-92e4-c88687f7a689/content#page=32",
+      "publisher": "University of Barcelona",
+      "desc": "2014 · section 2.3, printed p. 29, PDF p. 32 · Scodra and modern Shkodër",
+      "kind": "document",
+      "lic": "read-only",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-shpuza-scodra",
+      "label": "Saimir Shpuza · Scodra and the Labeates",
+      "url": "https://novensia.uw.edu.pl/wp-content/uploads/sites/51/2021/04/Novensia_28.pdf#page=45",
+      "publisher": "University of Warsaw",
+      "desc": "Novensia 28 (2017), printed pp. 45 and 47 · Genthios and Scodra",
+      "kind": "document",
+      "lic": "read-only",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-livy-44",
+      "label": "Livy · History of Rome, Book 44",
+      "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_44#31",
+      "publisher": "Wikisource",
+      "desc": "Book 44, section 31 · Gentius at Scodra",
+      "kind": "document",
+      "lic": "read-only",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-wikidata-q380555",
+      "label": "Wikidata · Q380555",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q380555.json?revision=2562486435",
+      "publisher": "Wikidata",
+      "desc": "Revision 2562486435 · Gentius identifier and English label",
+      "kind": "dataset",
+      "lic": "cc0",
+      "terms": "Wikidata structured data · CC0 1.0"
+    },
+    {
+      "id": "source/al-wikidata-q42716631",
+      "label": "Wikidata · Q42716631",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q42716631.json?revision=2516808525",
+      "publisher": "Wikidata",
+      "desc": "Revision 2516808525 · Scodra identifier and English label",
+      "kind": "dataset",
+      "lic": "cc0",
+      "terms": "Wikidata structured data · CC0 1.0"
     }
   ]
 }
