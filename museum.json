@@ -1,0 +1,57 @@
+{
+  "about": "The Place Index, a first study of Albania.",
+  "country": {
+    "slug": "albania",
+    "name": "Albania",
+    "wikidata": "Q222",
+    "iso": "AL"
+  },
+  "engine": {
+    "ref": "v0.1.12",
+    "sha": "6a272999af712b5136d8f22528cb41ae230a1fd4"
+  },
+  "lang": "en",
+  "title": "The Place Index",
+  "short_title": "Albania",
+  "tagline": "Read the evidence for a place, a date or a garment.",
+  "themes": {
+    "dark": "Night",
+    "light": "Day"
+  },
+  "scripts": [
+    {
+      "id": "latn",
+      "lang": "sq",
+      "letters": "çëÇË"
+    }
+  ],
+  "map": {
+    "frame": [
+      18,
+      38,
+      22,
+      44
+    ],
+    "known": {
+      "north_of": [
+        "place/shkoder",
+        "place/vlore"
+      ],
+      "east_of": [
+        "place/korce",
+        "place/durres"
+      ]
+    }
+  },
+  "pictures": {
+    "human_remains": "none"
+  },
+  "floors": {
+    "connections": 1,
+    "same_point": 1
+  },
+  "budgets": {
+    "scripts": 50000,
+    "fonts": 200000
+  }
+}

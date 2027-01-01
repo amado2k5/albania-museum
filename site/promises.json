@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "families": {
+    "about": "/about/",
+    "city-histories": "/city-histories/",
+    "place-index": "/place-index/",
+    "holder": "/holder/",
+    "object": "/object/",
+    "period": "/period/",
+    "place": "/place/",
+    "source": "/source/"
+  },
+  "search": [
+    "/search/index.json",
+    "/search/guides.json"
+  ],
+  "atlas": false,
+  "media": false,
+  "texts": {
+    "index": "/search/text/index.json",
+    "word": "county"
+  },
+  "graph": {
+    "record": "place/berat"
+  }
+}

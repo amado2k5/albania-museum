@@ -1,0 +1,23 @@
+{
+  "about": "The study follows the administrative reform and the transition to the later division.",
+  "first_sure_year": 1,
+  "first_dated_year": 1,
+  "words": [],
+  "chapters": [
+    {
+      "n": 1,
+      "id": "period/administrative-division",
+      "label": "Administrative division",
+      "long": "The 2014 reform and the transition under Law 100/2026.",
+      "start": 2014,
+      "end": null,
+      "src": {
+        "start": {
+          "label": "INSTAT · Administrative divisions",
+          "authority": "https://www.instat.gov.al/en/documentation/classifications/version/?verId=3488",
+          "note": "Classification 3488 · county and municipality levels; reform of 31 July 2014"
+        }
+      }
+    }
+  ]
+}

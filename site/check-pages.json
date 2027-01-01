@@ -1,0 +1,31 @@
+{
+  "families": {
+    "home": "/",
+    "record": "/place/county-berat/",
+    "map": "/map/",
+    "city-index": "/city-histories/",
+    "city": "/city-histories/berat/",
+    "age": "/period/administrative-division/",
+    "about": "/about/",
+    "method": "/about/method/",
+    "pair": "/place-connections/",
+    "search": "/search/",
+    "index": "/place-index/",
+    "by-name": "/place-index/place/"
+  },
+  "also": [
+    "/about/volunteer/",
+    "/about/donate/",
+    "/object/met-159200/"
+  ],
+  "scripted": [
+    {
+      "fills": "search",
+      "page": "/search/#q=Berat",
+      "empty": "/search/#q=zzzznomatch",
+      "service": "search",
+      "ready": "#find-status[data-ready=\"true\"]",
+      "region": "#find-status"
+    }
+  ]
+}

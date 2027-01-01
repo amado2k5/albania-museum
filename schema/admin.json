@@ -1,0 +1,88 @@
+{
+  "about": "The twelve counties of Albania. County labels use seat coordinates. The two municipal arrangements are documented separately.",
+  "unit_key": "unit",
+  "levels": [
+    {
+      "kind": "country",
+      "rank": 5
+    },
+    {
+      "kind": "county",
+      "rank": 4
+    }
+  ],
+  "units": [
+    {
+      "unit": "AL-01",
+      "kind": "county",
+      "name": "Berat",
+      "record": "place/county-berat"
+    },
+    {
+      "unit": "AL-09",
+      "kind": "county",
+      "name": "Dibër",
+      "record": "place/county-diber"
+    },
+    {
+      "unit": "AL-02",
+      "kind": "county",
+      "name": "Durrës",
+      "record": "place/county-durres"
+    },
+    {
+      "unit": "AL-03",
+      "kind": "county",
+      "name": "Elbasan",
+      "record": "place/county-elbasan"
+    },
+    {
+      "unit": "AL-04",
+      "kind": "county",
+      "name": "Fier",
+      "record": "place/county-fier"
+    },
+    {
+      "unit": "AL-05",
+      "kind": "county",
+      "name": "Gjirokastër",
+      "record": "place/county-gjirokaster"
+    },
+    {
+      "unit": "AL-06",
+      "kind": "county",
+      "name": "Korçë",
+      "record": "place/county-korce"
+    },
+    {
+      "unit": "AL-07",
+      "kind": "county",
+      "name": "Kukës",
+      "record": "place/county-kukes"
+    },
+    {
+      "unit": "AL-08",
+      "kind": "county",
+      "name": "Lezhë",
+      "record": "place/county-lezhe"
+    },
+    {
+      "unit": "AL-10",
+      "kind": "county",
+      "name": "Shkodër",
+      "record": "place/county-shkoder"
+    },
+    {
+      "unit": "AL-11",
+      "kind": "county",
+      "name": "Tiranë",
+      "record": "place/county-tirane"
+    },
+    {
+      "unit": "AL-12",
+      "kind": "county",
+      "name": "Vlorë",
+      "record": "place/county-vlore"
+    }
+  ]
+}

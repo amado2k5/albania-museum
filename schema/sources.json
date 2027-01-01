@@ -1,0 +1,195 @@
+{
+  "about": "Sources for the county, settlement and garment records.",
+  "sources": [
+    {
+      "id": "source/al-geonames-berat",
+      "kind": "gazetteer",
+      "label": "GeoNames · Berat",
+      "url": "https://www.geonames.org/3186084/berat.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3186084 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-counties",
+      "kind": "gazetteer",
+      "label": "GeoNames · Administrative Division of Albania",
+      "url": "https://www.geonames.org/AL/administrative-division-albania.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "County rows · ISO subdivision codes, county and capital identifiers",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-durres",
+      "kind": "gazetteer",
+      "label": "GeoNames · Durrës",
+      "url": "https://www.geonames.org/3185728/durres.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3185728 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-elbasan",
+      "kind": "gazetteer",
+      "label": "GeoNames · Elbasan",
+      "url": "https://www.geonames.org/783263/elbasan.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "783263 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-fier",
+      "kind": "gazetteer",
+      "label": "GeoNames · Fier",
+      "url": "https://www.geonames.org/3185672/fier.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3185672 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-gjirokaster",
+      "kind": "gazetteer",
+      "label": "GeoNames · Gjirokastër",
+      "url": "https://www.geonames.org/783148/gjirokaster.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "783148 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-korce",
+      "kind": "gazetteer",
+      "label": "GeoNames · Korçë",
+      "url": "https://www.geonames.org/782756/korce.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "782756 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-kukes",
+      "kind": "gazetteer",
+      "label": "GeoNames · Kukës",
+      "url": "https://www.geonames.org/782661/kukes.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "782661 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-lezhe",
+      "kind": "gazetteer",
+      "label": "GeoNames · Lezhë",
+      "url": "https://www.geonames.org/3184935/lezhe.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3184935 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-peshkopi",
+      "kind": "gazetteer",
+      "label": "GeoNames · Peshkopi",
+      "url": "https://www.geonames.org/782061/peshkopi.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "782061 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-shkoder",
+      "kind": "gazetteer",
+      "label": "GeoNames · Shkodër",
+      "url": "https://www.geonames.org/3184081/shkoder.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3184081 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-tirane",
+      "kind": "gazetteer",
+      "label": "GeoNames · Tiranë",
+      "url": "https://www.geonames.org/3183875/tirana.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3183875 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-geonames-vlore",
+      "kind": "gazetteer",
+      "label": "GeoNames · Vlorë",
+      "url": "https://www.geonames.org/3183719/vlore.html",
+      "publisher": "GeoNames",
+      "lic": "cc-by",
+      "desc": "3183719 · populated place, county identifier and coordinates",
+      "terms": "GeoNames · CC BY 4.0"
+    },
+    {
+      "id": "source/al-instat-divisions",
+      "kind": "dataset",
+      "label": "INSTAT · Administrative divisions",
+      "url": "https://www.instat.gov.al/en/documentation/classifications/version/?verId=3488",
+      "publisher": "INSTAT",
+      "lic": "read-only",
+      "desc": "Classification 3488 · county and municipality levels; reform of 31 July 2014",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-instat-yearbook",
+      "kind": "book",
+      "label": "INSTAT · Regional Statistical Yearbook 2023",
+      "url": "https://instat.gov.al/media/12917/regional-statistical-yearbook-2023__.pdf",
+      "publisher": "INSTAT",
+      "lic": "read-only",
+      "desc": "Table II.1, prefectures, and Table II.2, municipalities, p. 26",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-law-100-2026",
+      "kind": "document",
+      "label": "Albania · Law 100/2026 on territorial division",
+      "url": "https://www.qbz.gov.al/pdf/491983b5a5b7102b5739d8a0a141cbc3b2e3d5004eac9f8ea63d648de1ec4888.pdf",
+      "publisher": "Assembly of Albania",
+      "lic": "read-only",
+      "desc": "Articles 1–6, pp. 1–2, county tables pp. 3–28 and maps pp. 29–42",
+      "terms": "Citation only. The museum uses original prose."
+    },
+    {
+      "id": "source/al-met-159200",
+      "kind": "museum-collection",
+      "label": "Metropolitan Museum of Art · Coat · 2009.300.646",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/159200",
+      "publisher": "Metropolitan Museum of Art",
+      "lic": "cc0",
+      "desc": "Object 159200 · title, date, medium, place of manufacture, accession number, repository and credit line",
+      "terms": "The Metropolitan Museum of Art · CC0 1.0 for Open Access catalogue data"
+    },
+    {
+      "id": "source/al-met-159203",
+      "kind": "museum-collection",
+      "label": "Metropolitan Museum of Art · Ensemble · 2009.300.649a, b",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/159203",
+      "publisher": "Metropolitan Museum of Art",
+      "lic": "cc0",
+      "desc": "Object 159203 · title, date, medium, place of manufacture, accession number, repository and credit line",
+      "terms": "The Metropolitan Museum of Art · CC0 1.0 for Open Access catalogue data"
+    },
+    {
+      "id": "source/al-met-159205",
+      "kind": "museum-collection",
+      "label": "Metropolitan Museum of Art · Ensemble · 2009.300.650a–d",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/159205",
+      "publisher": "Metropolitan Museum of Art",
+      "lic": "cc0",
+      "desc": "Object 159205 · title, date, medium, place of manufacture, accession number, repository and credit line",
+      "terms": "The Metropolitan Museum of Art · CC0 1.0 for Open Access catalogue data"
+    }
+  ]
+}

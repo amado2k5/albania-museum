@@ -1,0 +1,19 @@
+{
+  "about": "Albanian places and the collection records in this study.",
+  "steps": [
+    {
+      "name": "Study records",
+      "where": {
+        "cls": [
+          "place",
+          "object",
+          "holder"
+        ]
+      }
+    }
+  ],
+  "never": [
+    "media",
+    "source"
+  ]
+}
