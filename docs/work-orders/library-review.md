@@ -33,3 +33,18 @@ Both manifest lines have class `unknown` and use `cite-only`. The two source rec
 The engine's library contract §§3.3, 3.4, 3.6 and 3.9 excludes unknown and read-only sources from its automatic library importer. Its scan title-page input accepts Internet Archive and ACO keys. These documents have neither. Do not invent a scan identifier, assert a books.sqlite index or mark a private translation as an official text. The title-pages gate tests only cited IA/ACO scans. A zero result there does not validate these two PDFs.
 
 Starting revision `0995546b15e3a09a53773804e0472bd2c075ab53`. The library register uses the citation-only convention.
+
+## Validation
+
+The engine initially flagged both source lines for key order. Its canonical writer preserved every field and value. The queue repair in PR 19 restored UTF-8 before the final run.
+
+Revision `58d348914fad0fe5ee618a70fb047c5ab8c05289` passed [GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53175070936).
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+246 pages, 782 files, 0.3 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
