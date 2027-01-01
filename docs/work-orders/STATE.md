@@ -10,7 +10,7 @@
 | L-05 | [Catalogue review](catalogue-review.md) on bac5213. Three Met records checked twice and imported. Towns remain unknown. |
 | L-06 | [Image review](image-review.md) on 6bb8423. Five views reviewed. No image files accepted. 159205 excluded. |
 | L-07 | [Site comparison](routes-review.md) on cacdf2f. Two linked places, zero documented travel segments. |
-| L-08 | Blocked by inputs or dependencies |
+| L-08 | [Library review](library-review.md) on 0995546. Two documents, 211 pages and eight locators. The article-number differences remain open. |
 | L-09 | Blocked by inputs or dependencies |
 | L-30 | Blocked by inputs or dependencies |
 | L-31 | Blocked by inputs or dependencies |

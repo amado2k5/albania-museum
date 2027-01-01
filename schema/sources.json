@@ -350,6 +350,46 @@
       "kind": "dataset",
       "lic": "cc0",
       "terms": "Wikidata structured data · CC0 1.0"
+    },
+    {
+      "id": "source/al-merkuri-legislation",
+      "kind": "book",
+      "label": "La legislazione albanese in materia religiosa. Fra passato e presente.",
+      "url": "https://www.vatrarberesh.it/biblioteca/ebooks/lalegislazione.pdf",
+      "publisher": "Università degli Studi di Macerata",
+      "lic": "read-only",
+      "desc": "Italian study with a legal appendix. The title page identifies Dorentina Merkuri and the University of Macerata, XXIII doctoral cycle. The title page gives no year.",
+      "facts": [
+        [
+          "author",
+          "Dorentina Merkuri"
+        ],
+        [
+          "language",
+          "it"
+        ]
+      ],
+      "terms": "Citation only. The reuse licence is unknown. The museum uses original prose."
+    },
+    {
+      "id": "source/al-qsha-history-2024",
+      "kind": "document",
+      "label": "Model testi i Maturës Shtetërore 2024. Lënda: Histori",
+      "url": "https://qsha.gov.al/wp-content/uploads/2024/06/Histori_Model-testi_MSH-2024.pdf",
+      "publisher": "Qendra e Shërbimeve Arsimore",
+      "lic": "read-only",
+      "desc": "Albanian model history examination. Question 32 contains excerpts from the 1946 and 1976 constitutions.",
+      "facts": [
+        [
+          "year",
+          2024
+        ],
+        [
+          "language",
+          "sq"
+        ]
+      ],
+      "terms": "© QSHA. Citation only. The museum uses original prose."
     }
   ]
 }
