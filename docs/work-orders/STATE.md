@@ -41,7 +41,7 @@
 | L-10g | Blocked by inputs or dependencies |
 | L-10h | Blocked by inputs or dependencies |
 | L-10i | [Interwar Albania](interwar-albania-review.md) on a5ade6b. Four sources and a Tirana link. Other diplomatic missions remain open. |
-| L-10j | Blocked by inputs or dependencies |
+| L-10j | [Occupation and resistance](occupation-and-resistance-review.md) on 2ed3eec. Two sources, two city links. Casualty totals remain open. |
 | L-10k | Blocked by inputs or dependencies |
 | L-10l | Blocked by inputs or dependencies |
 | L-10m | Blocked by inputs or dependencies |
