@@ -510,6 +510,26 @@
       "lic": "read-only",
       "desc": "Foreign Relations of the United States, 1939, vol. II, document 333, p. 380 · telegram 765.75/445, no. 27, opening paragraph",
       "terms": "Citation only. Original summary."
+    },
+    {
+      "id": "source/al-la-rocca-rilindja",
+      "kind": "document",
+      "label": "Francesco La Rocca · Rilindja",
+      "url": "https://ernie.uva.nl/viewer.p/21/56/object/122-159215",
+      "publisher": "University of Amsterdam",
+      "lic": "read-only",
+      "desc": "Rilindja · paragraphs on the term after 1945, the political chronology, Arbëresh literature and the Frashëri brothers",
+      "terms": "Francesco La Rocca · Encyclopedia of Romantic Nationalism in Europe, University of Amsterdam · Citation only. Original summary."
+    },
+    {
+      "id": "source/al-ata-independence",
+      "kind": "document",
+      "label": "Albanian Telegraphic Agency · Independence anniversary",
+      "url": "https://ata.gov.al/2026/11/28/shqiperia-kremton-114-vjetorin-e-shpalljes-se-pavaresise/",
+      "publisher": "Albanian Telegraphic Agency",
+      "lic": "read-only",
+      "desc": "28 November 2026 · opening account of the declaration at Vlorë and the national revival",
+      "terms": "Citation only. Original summary."
     }
   ]
 }
