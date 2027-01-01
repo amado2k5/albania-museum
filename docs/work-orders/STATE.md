@@ -51,7 +51,7 @@
 | L-20d | [Elbasan County](elbasan-review.md) on d328e6e. 50 units, 406 listings. Technical delineation remains open. |
 | L-20e | [Fier County](fier-review.md) on 92827e4. 42 units, 285 listings. Technical delineation remains open. |
 | L-20f | [Gjirokastër County](gjirokaster-review.md) on 3ef1fd5. 32 units, 276 listings. Technical delineation remains open. |
-| L-20g | Blocked by inputs or dependencies |
+| L-20g | [Korçë County](korce-review.md) on 46a6431. 37 units, 349 listings. Technical delineation remains open. |
 | L-20h | Blocked by inputs or dependencies |
 | L-20i | Blocked by inputs or dependencies |
 | L-20j | Blocked by inputs or dependencies |
