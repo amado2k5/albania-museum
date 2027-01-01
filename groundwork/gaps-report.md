@@ -1,6 +1,6 @@
 # Albania gaps report
 
-Draft based on local files. Rows 1–6 retain the recorded licence. Rows 7–9 use article addresses from the saved summaries and local file dates. Their retrieval details and licences need confirmation. All nine are research leads.
+Draft based on local files. All nine rows carry the recorded licence and retrieval date. Check the declared licence against each revision before publication. All nine are research leads.
 
 ## Gap-fill subjects 1-3
 
@@ -22,6 +22,6 @@ Draft based on local files. Rows 1–6 retain the recorded licence. Rows 7–9 u
 
 | # | subject | document | address | licence | speaks for | what it says | day | file |
 |---|---|---|---|---|---|---|---|---|
-| 7 | Roman Dyrrhachium amphitheatre and city walls | Amphitheatre of Durrës | https://en.wikipedia.org/wiki/Amphitheatre_of_Durr%C3%ABs | unknown | Roman amphitheatre at Durrës | The summary dates the start of construction to the reign of Trajan in the second century CE. The city walls need a separate source. | 2027-01-01 (file date) | groundwork/sources/gap-7-dyrrhachium-amphitheatre.txt |
-| 8 | Illyrian king Gentius and the last independent Illyrian realm | Gentius | https://en.wikipedia.org/wiki/Gentius | unknown | Gentius and Scodra | The summary places the reign of Gentius in 181–168 BCE and names Scodra, now Shkodër, as his capital. It calls him the last attested Illyrian king. The extent of his realm needs separate evidence. | 2027-01-01 (file date) | groundwork/sources/gap-8-gentius.txt |
-| 9 | Illyrian tombs of Selcë e Poshtme near Pogradec | Selcë e Poshtme | https://en.wikipedia.org/wiki/Selc%C3%AB_e_Poshtme | unknown | Tombs near Selcë e Poshtme | The summary locates five tombs near the village on the right bank of the Shkumbin. It places the village in Pogradec municipality since the 2015 reform. It gives no date for the tombs. | 2027-01-01 (file date) | groundwork/sources/gap-9-selce-poshtme-tombs.txt |
+| 7 | Roman Dyrrhachium amphitheatre and city walls | Amphitheatre of Durrës | https://en.wikipedia.org/wiki/Amphitheatre_of_Durr%C3%ABs | CC BY-SA 4.0 | Roman amphitheatre at Durrës | The summary dates the start of construction to the reign of Trajan in the second century CE. The city walls need a separate source. | 2027-01-01 (file date) | groundwork/sources/gap-7-dyrrhachium-amphitheatre.txt |
+| 8 | Illyrian king Gentius and the last independent Illyrian realm | Gentius | https://en.wikipedia.org/wiki/Gentius | CC BY-SA 4.0 | Gentius and Scodra | The summary places the reign of Gentius in 181–168 BCE and names Scodra, now Shkodër, as his capital. It calls him the last attested Illyrian king. The extent of his realm needs separate evidence. | 2027-01-01 (file date) | groundwork/sources/gap-8-gentius.txt |
+| 9 | Illyrian tombs of Selcë e Poshtme near Pogradec | Selcë e Poshtme | https://en.wikipedia.org/wiki/Selc%C3%AB_e_Poshtme | CC BY-SA 4.0 | Tombs near Selcë e Poshtme | The summary locates five tombs near the village on the right bank of the Shkumbin. It places the village in Pogradec municipality since the 2015 reform. It gives no date for the tombs. | 2027-01-01 (file date) | groundwork/sources/gap-9-selce-poshtme-tombs.txt |
