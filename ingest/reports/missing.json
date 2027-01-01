@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "about": "For each class, how many records have no date, no place, no picture, no licence and no second source. Written by \"museum ingest\".",
+ "classes": {
+  "holder": {
+   "records": 1,
+   "no_date": 1,
+   "no_place": 1,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "object": {
+   "records": 3,
+   "no_date": 3,
+   "no_place": 3,
+   "no_picture": 3,
+   "no_licence": 0,
+   "no_second_source": 3
+  },
+  "period": {
+   "records": 1,
+   "no_date": 0,
+   "no_place": 1,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "place": {
+   "records": 115,
+   "no_date": 115,
+   "no_place": 0,
+   "no_picture": 115,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "source": {
+   "records": 28,
+   "no_date": 28,
+   "no_place": 28,
+   "no_picture": 28,
+   "no_licence": 0,
+   "no_second_source": 28
+  }
+ }
+}

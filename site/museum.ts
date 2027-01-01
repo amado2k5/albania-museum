@@ -38,7 +38,10 @@ export default {
     const views = new Map(records.map(r => [r.url, recordView(ctx.store, r)]))
     const classes = [...new Set(records.map(r => r.cls))].sort()
     const counties = ordered.filter(r => r.cls === 'place' && r.kind === 'county')
-    const seats = ordered.filter(r => r.cls === 'place' && r.kind === 'settlement')
+    const seatIds = new Set(counties.flatMap(r => (r.rel ?? []).filter(e => e[0] === 'seat_at').map(e => e[1])))
+    const seats = ordered.filter(r => seatIds.has(r.id))
+    const settlements = ordered.filter(r => r.cls === 'place' && r.kind === 'settlement' && !seatIds.has(r.id))
+    const sites = ordered.filter(r => r.cls === 'place' && r.kind !== 'county' && r.kind !== 'settlement')
     const countyOf = (seat: R) => counties.find(r => r.x?.unit === seat.x?.unit)
     const pageHtml = (url: string, title: string, body: Raw) => {
       const view = views.get(url)
@@ -78,7 +81,9 @@ export default {
     for (const cls of classes) {
       const items = ordered.filter(r => r.cls === cls)
       const body = cls === 'place'
-        ? h`<h2>Counties</h2>${links(counties)}<h2>County seats</h2>${links(seats)}`
+        ? h`<h2>Counties</h2>${links(counties)}<h2>County seats</h2>${links(seats)}
+          ${settlements.length ? h`<h2>Other settlements</h2>${links(settlements)}` : ''}
+          ${sites.length ? h`<h2>Other places</h2>${links(sites)}` : ''}`
         : links(items)
       page(indexUrl(cls), 'Index · ' + cls, h`<h1>Index · ${cls}</h1>${classLinks}${body}`, 'by-name')
     }
@@ -137,7 +142,7 @@ export default {
         ${dates.length || facts.length ? h`<dl class="record-facts">${dates}${facts}</dl>` : ''}
         ${view.position ? h`<p>${view.position.text}${cites(view.position.note)} · <a href="/map/">Map</a></p>` : ''}
         ${r.kind === 'county' ? h`<h2>Administrative history</h2>${agesOfPlace(ctx.store, view.lines)}` : ''}
-        ${r.kind === 'settlement' ? h`<p><a href="${cityUrl(r)}">City history</a></p>` : ''}
+        ${seatIds.has(r.id) ? h`<p><a href="${cityUrl(r)}">City history</a></p>` : ''}
         ${r.cls === 'source' && r.page ? h`<p><a href="${r.page}">Read the source</a></p>` : ''}
         ${r.cls === 'source' && typeof r.x?.terms === 'string' ? h`<p>${r.x.terms}</p>` : ''}
         ${related.length ? h`<h2>Related records</h2>${links(related)}` : ''}
@@ -160,7 +165,7 @@ export default {
       <p>The service you choose handles the payment. The museum never sees your card details. A gift buys neither access nor a say in what the museum publishes.</p>`), 'about')
     page('/about/method/', 'How the index was made', h`<h1>How the index was made</h1>
       <p>AI agents built this museum. No human historian has reviewed its texts. Each record links to its sources. Read the date of a municipal list separately from the date a change takes effect.</p>
-      <p>Coordinates identify the county seats. The clothing records give a country of origin without a town.</p>`, 'method')
+      <p>The map marks the county seats. Other place records give their own reference points. The clothing records give a country of origin without a town.</p>`, 'method')
     page('/about/privacy/', 'Privacy', h`<h1>Privacy</h1>
       <p>Search runs in your browser. Your theme choice stays in local storage. The host adds /.webmcp/bridge.js to each page. It lets compatible browsers find the museum’s tools.</p>
       <p>A message to ${contact} sends your address and the information you write. If you donate, the payment service handles your details.</p>`, 'about')

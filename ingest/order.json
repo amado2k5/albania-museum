@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {
+      "name": "priority-places",
+      "run": "selected",
+      "stage": "places",
+      "list": "priority-places"
+    }
+  ]
+}

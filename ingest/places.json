@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "about": "Use English and Albanian names in Latin script. The three site records cite independent reference points. Hold conflicting or unreferenced Wikidata positions.",
+  "floor": "A",
+  "max_records": 20000,
+  "nature_wikipedias": 5,
+  "pleiades_only": true,
+  "join_km": {
+    "pleiades": 25,
+    "thurayya": 10,
+    "same_name": 3
+  },
+  "units": null,
+  "name_languages": {
+    "en": [
+      "Latn"
+    ],
+    "sq": [
+      "Latn"
+    ]
+  },
+  "hold_points": [
+    [
+      "Q188694",
+      "The park and city positions differ by about 1,323 metres."
+    ],
+    [
+      "Q779868",
+      "The amphitheatre coordinate has no cited reference."
+    ]
+  ],
+  "hold_types": [],
+  "contested": [],
+  "keep": [],
+  "leave_out": []
+}
