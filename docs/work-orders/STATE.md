@@ -2,7 +2,7 @@
 
 | Order | State |
 |---|---|
-| L-00 | Verified locally, 46 files, 135 queue numbers without dedicated files |
+| L-00 | Verified locally, 49 files, 132 queue numbers without dedicated files |
 | L-01 | [Base list review](base-list-review.md) on c69cfa1. 12 counties, 19 sources, 3 collection links, 1 chapter. All 43 source checks passed. |
 | L-02 | [Gazetteer review](gazetteer-review.md) on 3cd4418. 100 priority settlements, 3 archaeological sites and 12 counties. Selected import verified. Full harvest pending. |
 | L-03 | [Parent review](parent-records-review.md) on 161f2b7, export dd36d8908e1. 12 people and 44 sources, 30 pending links. |
@@ -11,7 +11,7 @@
 | L-06 | [Image review](image-review.md) on 6bb8423. Five views reviewed. No image files accepted. 159205 excluded. |
 | L-07 | [Site comparison](routes-review.md) on cacdf2f. Two linked places, zero documented travel segments. |
 | L-08 | [Library review](library-review.md) on 0995546. Two documents, 211 pages and eight locators. The article-number differences remain open. |
-| L-09 | Blocked by inputs or dependencies |
+| L-09 | [Gap review](gap-review.md) on 7a7432c. All 150 subjects checked. Each has an open question. |
 | L-30 | Blocked by inputs or dependencies |
 | L-31 | Blocked by inputs or dependencies |
 | L-40 | Blocked by inputs or dependencies |
