@@ -47,7 +47,7 @@
 | L-10m | Blocked by inputs or dependencies |
 | L-20a | [Berat County](berat-review.md) on 6205777. 25 units, 251 listings. Technical delineation remains open. |
 | L-20b | [Dibër County](diber-review.md) on 684d4ea. 35 units, 286 listings. Technical delineation remains open. |
-| L-20c | Blocked by inputs or dependencies |
+| L-20c | [Durrës County](durres-review.md) on fb06fdc. 16 units, 119 listings. Technical delineation remains open. |
 | L-20d | Blocked by inputs or dependencies |
 | L-20e | Blocked by inputs or dependencies |
 | L-20f | Blocked by inputs or dependencies |
