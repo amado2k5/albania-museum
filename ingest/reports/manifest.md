@@ -4,10 +4,10 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 0 files, 0 lines, 0 different paths
+- 1 files, 56 lines, 56 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 0 paths are left to import
+- 56 paths are left to import
 - 0 lines cannot be read
 
 ## The manifests (own-manifest.jsonl)

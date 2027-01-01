@@ -2,8 +2,378 @@
  "v": 1,
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
+  "im": "im",
   "selected-priority-places": "priority-places"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "person/avni-rustemi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q222",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/bajram-curri": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q474651",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q123615",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hasan-prishtina": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q911241",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q17151",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q210197",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/haxhi-zeka": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q222",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q112657",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ismail-qemali": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q159610",
+      {
+       "cert": "medium",
+       "s": 7
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q3437",
+      {
+       "cert": "medium",
+       "s": 7
+      }
+     ]
+    ]
+   ]
+  },
+  "person/kara-ahmed-pasha": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q222",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q406",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q406",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/luigj-gurakuqi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q131638",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q3519",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/naim-frasheri": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q467692",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "sibling_of",
+      "wikidata:Q317988",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "lived_in",
+      "wikidata:Q406",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "died_in",
+      "wikidata:Q406",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "born_in",
+      "wikidata:Q222",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/omer-nishani": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q173690",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q19689",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/omer-vrioni-ii": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q467692",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q170244",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sami-frasheri": {
+   "rel": [
+    [
+     0,
+     [
+      "sibling_of",
+      "wikidata:Q317988",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q406",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "died_in",
+      "wikidata:Q406",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "born_in",
+      "wikidata:Q222",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sinan-pasha": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q192123",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q406",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }

@@ -5,6 +5,11 @@
       "run": "selected",
       "stage": "places",
       "list": "priority-places"
+    },
+    {
+      "name": "im",
+      "run": "im",
+      "stage": "im"
     }
   ]
 }
