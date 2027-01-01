@@ -9,3 +9,16 @@ The tables on PDF pages 20–21 list 21 administrative units. The tables contain
 The map on page 39 uses dashed lines for municipal boundaries and fine lines for administrative units. The colour key names 7 towns. The final column has 7 town entries under the counting method used for the annex. The map and the table give the same seven towns. These names are kept with their own source.
 
 The map is a legal reference. Article 4 provides for a separate technical delineation. The site marks the county seat using the GeoNames point. The 2021 reference outline is retained as dated evidence. The county sheet and statistical tables are citation-only. The coordinate attribution is CC BY 4.0.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53189040881) passed on `7294df3617fd6316508e90fc090af98df9c90b1b`. The county page, source links and map list passed the built-site checks. The page lists the municipalities directly in the HTML.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+248 pages, 803 files, 0.5 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
