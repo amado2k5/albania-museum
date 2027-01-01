@@ -55,5 +55,5 @@
 | L-20h | [Kukës County](kukes-review.md) on 76a6364. 27 units, 189 listings. Technical delineation remains open. |
 | L-20i | [Lezhë County](lezhe-review.md) on a8af88c. 21 units, 182 listings. Technical delineation remains open. |
 | L-20j | [Shkodër County](shkoder-review.md) on 930f02f. 33 units, 277 listings. Technical delineation remains open. |
-| L-20k | Blocked by inputs or dependencies |
+| L-20k | [Tiranë County](tirane-review.md) on b151d98. 43 units, 242 listings. Technical delineation remains open. |
 | L-20l | Blocked by inputs or dependencies |
