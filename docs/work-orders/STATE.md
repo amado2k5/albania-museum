@@ -52,7 +52,7 @@
 | L-20e | [Fier County](fier-review.md) on 92827e4. 42 units, 285 listings. Technical delineation remains open. |
 | L-20f | [Gjirokastër County](gjirokaster-review.md) on 3ef1fd5. 32 units, 276 listings. Technical delineation remains open. |
 | L-20g | [Korçë County](korce-review.md) on 46a6431. 37 units, 349 listings. Technical delineation remains open. |
-| L-20h | Blocked by inputs or dependencies |
+| L-20h | [Kukës County](kukes-review.md) on 76a6364. 27 units, 189 listings. Technical delineation remains open. |
 | L-20i | Blocked by inputs or dependencies |
 | L-20j | Blocked by inputs or dependencies |
 | L-20k | Blocked by inputs or dependencies |
