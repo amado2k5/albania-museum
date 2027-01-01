@@ -1,0 +1,59 @@
+# Albania · Order state
+
+| Order | State |
+|---|---|
+| L-00 | Verified locally, 19 files, 141 gaps |
+| L-01 | Blocked by inputs or dependencies |
+| L-02 | Blocked by inputs or dependencies |
+| L-03 | Blocked by inputs or dependencies |
+| L-04 | Blocked by inputs or dependencies |
+| L-05 | Blocked by inputs or dependencies |
+| L-06 | Blocked by inputs or dependencies |
+| L-07 | Blocked by inputs or dependencies |
+| L-08 | Blocked by inputs or dependencies |
+| L-09 | Blocked by inputs or dependencies |
+| L-30 | Blocked by inputs or dependencies |
+| L-31 | Blocked by inputs or dependencies |
+| L-40 | Blocked by inputs or dependencies |
+| L-41 | Blocked by inputs or dependencies |
+| L-50 | Blocked by inputs or dependencies |
+| L-51 | Blocked by inputs or dependencies |
+| L-52 | Blocked by inputs or dependencies |
+| L-53 | Blocked by inputs or dependencies |
+| L-54 | Blocked by inputs or dependencies |
+| L-55 | Blocked by inputs or dependencies |
+| L-60 | Blocked by inputs or dependencies |
+| L-61 | Blocked by inputs or dependencies |
+| L-62 | Blocked by inputs or dependencies |
+| L-63 | Blocked by inputs or dependencies |
+| L-64 | Blocked by inputs or dependencies |
+| L-70 | Blocked by inputs or dependencies |
+| L-71 | Blocked by inputs or dependencies |
+| L-72 | Blocked by inputs or dependencies |
+| L-80 | Blocked by inputs or dependencies |
+| L-81 | Blocked by inputs or dependencies |
+| L-10a | Blocked by inputs or dependencies |
+| L-10b | Blocked by inputs or dependencies |
+| L-10c | Blocked by inputs or dependencies |
+| L-10d | Blocked by inputs or dependencies |
+| L-10e | Blocked by inputs or dependencies |
+| L-10f | Blocked by inputs or dependencies |
+| L-10g | Blocked by inputs or dependencies |
+| L-10h | Blocked by inputs or dependencies |
+| L-10i | Blocked by inputs or dependencies |
+| L-10j | Blocked by inputs or dependencies |
+| L-10k | Blocked by inputs or dependencies |
+| L-10l | Blocked by inputs or dependencies |
+| L-10m | Blocked by inputs or dependencies |
+| L-20a | Blocked by inputs or dependencies |
+| L-20b | Blocked by inputs or dependencies |
+| L-20c | Blocked by inputs or dependencies |
+| L-20d | Blocked by inputs or dependencies |
+| L-20e | Blocked by inputs or dependencies |
+| L-20f | Blocked by inputs or dependencies |
+| L-20g | Blocked by inputs or dependencies |
+| L-20h | Blocked by inputs or dependencies |
+| L-20i | Blocked by inputs or dependencies |
+| L-20j | Blocked by inputs or dependencies |
+| L-20k | Blocked by inputs or dependencies |
+| L-20l | Blocked by inputs or dependencies |
