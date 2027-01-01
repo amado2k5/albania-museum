@@ -13,6 +13,7 @@ counts = Counter()
 for name, folder in (
     ("harvest_manifest-gap-fill.jsonl", Path("/Volumes/LaCie/devin-harvest/albania")),
     ("local-research.jsonl", project.parent / "albania-evidence"),
+    ("administration.jsonl", project.parent / "albania-county-evidence"),
 ):
     root = folder.resolve(strict=True)
     for line in (groundwork / "manifests" / name).read_text().splitlines():

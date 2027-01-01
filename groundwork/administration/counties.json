@@ -1,0 +1,373 @@
+[
+  {
+    "county": "Berat",
+    "instat_code": "01",
+    "iso": "AL-01",
+    "geonames_county_id": 865730,
+    "seat": "Berat",
+    "geonames_seat_id": 3186084,
+    "seat_lon_lat": [
+      19.95222,
+      40.70583
+    ],
+    "seat_source": "https://www.geonames.org/3186084/berat.html",
+    "law_100_2026_table_pages": [
+      3,
+      4
+    ],
+    "law_100_2026_map_page": 31,
+    "municipalities_pre_2027_transition": [
+      "Berat",
+      "Dimal",
+      "Kuçovë",
+      "Skrapar",
+      "Poliçan"
+    ],
+    "municipalities_law_100_2026": [
+      "Berat",
+      "Kuçovë",
+      "Skrapar"
+    ]
+  },
+  {
+    "county": "Dibër",
+    "instat_code": "02",
+    "iso": "AL-09",
+    "geonames_county_id": 865731,
+    "seat": "Peshkopi",
+    "geonames_seat_id": 782061,
+    "seat_lon_lat": [
+      20.42858,
+      41.685
+    ],
+    "seat_source": "https://www.geonames.org/782061/peshkopi.html",
+    "law_100_2026_table_pages": [
+      5,
+      6
+    ],
+    "law_100_2026_map_page": 32,
+    "municipalities_pre_2027_transition": [
+      "Dibër",
+      "Bulqizë",
+      "Mat",
+      "Klos"
+    ],
+    "municipalities_law_100_2026": [
+      "Bulqizë",
+      "Dibër",
+      "Mat"
+    ]
+  },
+  {
+    "county": "Durrës",
+    "instat_code": "03",
+    "iso": "AL-02",
+    "geonames_county_id": 3344947,
+    "seat": "Durrës",
+    "geonames_seat_id": 3185728,
+    "seat_lon_lat": [
+      19.45469,
+      41.32355
+    ],
+    "seat_source": "https://www.geonames.org/3185728/durres.html",
+    "law_100_2026_table_pages": [
+      7,
+      7
+    ],
+    "law_100_2026_map_page": 33,
+    "municipalities_pre_2027_transition": [
+      "Durrës",
+      "Shijak",
+      "Krujë"
+    ],
+    "municipalities_law_100_2026": [
+      "Durrës",
+      "Krujë",
+      "Shijak"
+    ]
+  },
+  {
+    "county": "Elbasan",
+    "instat_code": "04",
+    "iso": "AL-03",
+    "geonames_county_id": 865732,
+    "seat": "Elbasan",
+    "geonames_seat_id": 783263,
+    "seat_lon_lat": [
+      20.08224,
+      41.11138
+    ],
+    "seat_source": "https://www.geonames.org/783263/elbasan.html",
+    "law_100_2026_table_pages": [
+      8,
+      10
+    ],
+    "law_100_2026_map_page": 34,
+    "municipalities_pre_2027_transition": [
+      "Elbasan",
+      "Cërrik",
+      "Belsh",
+      "Peqin",
+      "Gramsh",
+      "Librazhd",
+      "Prrenjas"
+    ],
+    "municipalities_law_100_2026": [
+      "Elbasan",
+      "Gramsh",
+      "Librazhd",
+      "Peqin"
+    ]
+  },
+  {
+    "county": "Fier",
+    "instat_code": "05",
+    "iso": "AL-04",
+    "geonames_county_id": 3344948,
+    "seat": "Fier",
+    "geonames_seat_id": 3185672,
+    "seat_lon_lat": [
+      19.55823,
+      40.7251
+    ],
+    "seat_source": "https://www.geonames.org/3185672/fier.html",
+    "law_100_2026_table_pages": [
+      11,
+      12
+    ],
+    "law_100_2026_map_page": 35,
+    "municipalities_pre_2027_transition": [
+      "Fier",
+      "Lushnje",
+      "Patos",
+      "Roskovec",
+      "Divjakë",
+      "Mallakastër"
+    ],
+    "municipalities_law_100_2026": [
+      "Fier",
+      "Lushnjë",
+      "Mallakastër",
+      "Roskovec"
+    ]
+  },
+  {
+    "county": "Gjirokastër",
+    "instat_code": "06",
+    "iso": "AL-05",
+    "geonames_county_id": 865733,
+    "seat": "Gjirokastër",
+    "geonames_seat_id": 783148,
+    "seat_lon_lat": [
+      20.13889,
+      40.07583
+    ],
+    "seat_source": "https://www.geonames.org/783148/gjirokaster.html",
+    "law_100_2026_table_pages": [
+      13,
+      14
+    ],
+    "law_100_2026_map_page": 36,
+    "municipalities_pre_2027_transition": [
+      "Gjirokastër",
+      "Libohovë",
+      "Përmet",
+      "Këlcyrë",
+      "Tepelenë",
+      "Memaliaj",
+      "Dropull"
+    ],
+    "municipalities_law_100_2026": [
+      "Dropull",
+      "Gjirokastër",
+      "Përmet",
+      "Tepelenë"
+    ]
+  },
+  {
+    "county": "Korçë",
+    "instat_code": "07",
+    "iso": "AL-06",
+    "geonames_county_id": 865734,
+    "seat": "Korçë",
+    "geonames_seat_id": 782756,
+    "seat_lon_lat": [
+      20.78083,
+      40.61861
+    ],
+    "seat_source": "https://www.geonames.org/782756/korce.html",
+    "law_100_2026_table_pages": [
+      15,
+      17
+    ],
+    "law_100_2026_map_page": 37,
+    "municipalities_pre_2027_transition": [
+      "Korçë",
+      "Pogradec",
+      "Maliq",
+      "Pustec",
+      "Kolonjë",
+      "Devoll"
+    ],
+    "municipalities_law_100_2026": [
+      "Devoll",
+      "Kolonjë",
+      "Korçë",
+      "Pogradec",
+      "Pustec"
+    ]
+  },
+  {
+    "county": "Kukës",
+    "instat_code": "08",
+    "iso": "AL-07",
+    "geonames_county_id": 865735,
+    "seat": "Kukës",
+    "geonames_seat_id": 782661,
+    "seat_lon_lat": [
+      20.42194,
+      42.07694
+    ],
+    "seat_source": "https://www.geonames.org/782661/kukes.html",
+    "law_100_2026_table_pages": [
+      18,
+      19
+    ],
+    "law_100_2026_map_page": 38,
+    "municipalities_pre_2027_transition": [
+      "Kukës",
+      "Tropojë",
+      "Has"
+    ],
+    "municipalities_law_100_2026": [
+      "Has",
+      "Kukës",
+      "Tropojë"
+    ]
+  },
+  {
+    "county": "Lezhë",
+    "instat_code": "09",
+    "iso": "AL-08",
+    "geonames_county_id": 3344949,
+    "seat": "Lezhë",
+    "geonames_seat_id": 3184935,
+    "seat_lon_lat": [
+      19.64361,
+      41.78361
+    ],
+    "seat_source": "https://www.geonames.org/3184935/lezhe.html",
+    "law_100_2026_table_pages": [
+      20,
+      21
+    ],
+    "law_100_2026_map_page": 39,
+    "municipalities_pre_2027_transition": [
+      "Lezhë",
+      "Mirditë",
+      "Kurbin"
+    ],
+    "municipalities_law_100_2026": [
+      "Kurbin",
+      "Lezhë",
+      "Mirditë"
+    ]
+  },
+  {
+    "county": "Shkodër",
+    "instat_code": "10",
+    "iso": "AL-10",
+    "geonames_county_id": 3344950,
+    "seat": "Shkodër",
+    "geonames_seat_id": 3184081,
+    "seat_lon_lat": [
+      19.51258,
+      42.06828
+    ],
+    "seat_source": "https://www.geonames.org/3184081/shkoder.html",
+    "law_100_2026_table_pages": [
+      22,
+      23
+    ],
+    "law_100_2026_map_page": 40,
+    "municipalities_pre_2027_transition": [
+      "Shkodër",
+      "Vau i Dejës",
+      "Malësi e Madhe",
+      "Pukë",
+      "Fushë Arrës"
+    ],
+    "municipalities_law_100_2026": [
+      "Malësi e Madhe",
+      "Pukë",
+      "Shkodër",
+      "Vau-Dejës"
+    ]
+  },
+  {
+    "county": "Tiranë",
+    "instat_code": "11",
+    "iso": "AL-11",
+    "geonames_county_id": 3344951,
+    "seat": "Tiranë",
+    "geonames_seat_id": 3183875,
+    "seat_lon_lat": [
+      19.81866,
+      41.32744
+    ],
+    "seat_source": "https://www.geonames.org/3183875/tirana.html",
+    "law_100_2026_table_pages": [
+      24,
+      26
+    ],
+    "law_100_2026_map_page": 41,
+    "municipalities_pre_2027_transition": [
+      "Tiranë",
+      "Kamëz",
+      "Vorë",
+      "Kavajë",
+      "Rrogozhinë"
+    ],
+    "municipalities_law_100_2026": [
+      "Kamëz",
+      "Kavajë",
+      "Tiranë",
+      "Vorë"
+    ]
+  },
+  {
+    "county": "Vlorë",
+    "instat_code": "12",
+    "iso": "AL-12",
+    "geonames_county_id": 3344952,
+    "seat": "Vlorë",
+    "geonames_seat_id": 3183719,
+    "seat_lon_lat": [
+      19.48379,
+      40.4696
+    ],
+    "seat_source": "https://www.geonames.org/3183719/vlore.html",
+    "law_100_2026_table_pages": [
+      27,
+      28
+    ],
+    "law_100_2026_map_page": 42,
+    "municipalities_pre_2027_transition": [
+      "Vlorë",
+      "Himarë",
+      "Sarandë",
+      "Konispol",
+      "Delvinë",
+      "Finiq",
+      "Selenicë"
+    ],
+    "municipalities_law_100_2026": [
+      "Delvinë",
+      "Finiq",
+      "Himarë",
+      "Konispol",
+      "Sarandë",
+      "Vlorë"
+    ]
+  }
+]
