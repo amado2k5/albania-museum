@@ -9,7 +9,7 @@
 | L-04 | [Historical names](historical-names-review.md) on 1ae417d. 17 decisions, 2 new records. The dynasty and exact accession year remain open. |
 | L-05 | [Catalogue review](catalogue-review.md) on bac5213. Three Met records checked twice and imported. Towns remain unknown. |
 | L-06 | [Image review](image-review.md) on 6bb8423. Five views reviewed. No image files accepted. 159205 excluded. |
-| L-07 | Blocked by inputs or dependencies |
+| L-07 | [Site comparison](routes-review.md) on cacdf2f. Two linked places, zero documented travel segments. |
 | L-08 | Blocked by inputs or dependencies |
 | L-09 | Blocked by inputs or dependencies |
 | L-30 | Blocked by inputs or dependencies |

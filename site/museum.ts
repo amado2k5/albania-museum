@@ -167,6 +167,8 @@ export default {
       <ul id="results">${ordered.map(r => h`<li data-extra="${JSON.stringify([r.label, ...(r.names ?? []).map(n => n.t)])}">
         <small>${r.cls}</small> <a href="${r.url}" aria-label="${r.label}">${r.label}</a> <span dir="auto"></span></li>`)}</ul>
       <script type="module" src="/assets/place-search.js"></script>`, 'search')
+    const apollonia = ctx.store.byId.get('place/apollonia')
+    const butrint = ctx.store.byId.get('place/butrint')
     for (const r of records) {
       if (r.low) continue
       const view = views.get(r.url)!
@@ -175,6 +177,7 @@ export default {
       const facts = view.facts.map(fact => h`<dt>${fact.label}</dt><dd>${fact.parts.map(part =>
         h`${part.href ? h`<a href="${part.href}">${part.text}</a>` : part.text}${cites(part.note)}`)}</dd>`)
       const dates = dateRows(r, view, true)
+      const comparison = r === apollonia ? butrint : r === butrint ? apollonia : undefined
       const summary = typeof r.x?.summary === 'string' ? r.x.summary : ''
       const body = h`<p>${view.kind}</p><h1>${r.label}</h1>
         ${view.kept ? h`<p>${view.kept}</p>` : ''}
@@ -192,6 +195,7 @@ export default {
         ${seatIds.has(r.id) ? h`<p><a href="${cityUrl(r)}">City history</a></p>` : ''}
         ${r.cls === 'source' && r.page ? h`<p><a href="${r.page}">Read the source</a></p>` : ''}
         ${r.cls === 'source' && typeof r.x?.terms === 'string' ? h`<p>${r.x.terms}</p>` : ''}
+        ${comparison ? h`<p>Compare this site with ${link(comparison)}.</p>` : ''}
         ${related.length ? h`<h2>Related records</h2>${links(related)}` : ''}
         ${view.sources.length ? h`<h2>Sources</h2><ol class="references">${view.sources.map(sourceLine)}</ol>` : ''}
         <p><a href="${indexUrl(r.cls)}">Index · ${r.cls}</a> · <a href="/">Return to the place list</a></p>`
