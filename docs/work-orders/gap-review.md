@@ -4,9 +4,9 @@ The 150 queue entries each retain an open question. The numbers refer to the gap
 
 ## Evidence levels
 
-Starting revision `7a7432c48e302d5434a8f44c1b5f1b36b1b3b48b`. The comparison covered 36 repository inputs, including five harvest files, three import reports and 19 record shards. The two legal sources were checked against the library review. The records include 13 people, 116 places, three objects, one holder and one chapter.
+Starting revision `7a7432c48e302d5434a8f44c1b5f1b36b1b3b48b`. The comparison covered 36 repository inputs and six external review files, including five harvest files, three import reports and 19 record shards. The two legal sources were checked against the library review. The records include 13 people, 116 places, three objects, one holder and one chapter.
 
-The harvest audit verified 49 files. The three additional leads concern the aqueduct at Durrës, the Byzantine theme of Dyrrhachium and Byllis. These comprise 18 dedicated gap leads, 10 local research files and 21 administrative files. The other 132 queue numbers have no dedicated gap file. Several have relevant records or other evidence. The counts below classify each subject once by its strongest reviewed support. No subject is closed merely because a name appears in a catalogue, gazetteer or lead.
+The harvest audit verified 49 files. The three additional leads concern the aqueduct at Durrës, the Byzantine theme of Dyrrhachium and Byllis. The files comprise 18 dedicated gap leads, 10 local research files and 21 administrative files. The other 132 queue numbers have no dedicated gap file. Several have relevant records or other evidence. The counts below classify each subject once by its strongest reviewed support. No subject is closed merely because a name appears in a catalogue, gazetteer or lead.
 
 | Level | Subjects | Meaning |
 |---|---:|---|
@@ -182,3 +182,14 @@ The import reports give 12 inherited biographies, 44 inherited sources and 30 pe
 | 148 | Albanian objects in the Metropolitan Museum of Art New York | bounded direct evidence | Three garments have verified catalogue data. The manufacturing towns, early custody and image rights remain open. | Which additional Met records and documented transfers extend the three verified garments? |
 | 149 | Looted archaeological sites and the illicit antiquities trade in Albania | no specific evidence | No subject-specific evidence located in this review. | Which official seizure or restitution records establish the circumstances of specific cases? |
 | 150 | Conservation of endangered Ottoman townscapes and communist-era bunkers | no specific evidence | No subject-specific evidence located in this review. | Which dated conservation reports establish risks and interventions for each building type? |
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53176168242) checked revision `130fa33496e0ad8cb5c32ae4cd6aa882be8b5e34`.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
