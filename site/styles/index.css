@@ -129,6 +129,7 @@ form div { display: flex; flex-wrap: wrap; gap: .8rem; }
   .phone-menu { display: block; }
   .phone-menu summary { padding-block: .3rem; }
   main { padding-block: .35rem; }
+  main > p:first-child { margin-block: 0; }
   h1 { font-size: 1.7rem; margin-block: .55rem; }
   .mast { gap: .3rem; }
   .phone-menu { margin-block-start: .8rem; }
