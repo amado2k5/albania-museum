@@ -131,12 +131,24 @@ export default {
         || r.rel?.some(e => e[1] === o.id) || o.rel?.some(e => e[1] === r.id)))
       const facts = view.facts.map(fact => h`<dt>${fact.label}</dt><dd>${fact.parts.map(part =>
         h`${part.href ? h`<a href="${part.href}">${part.text}</a>` : part.text}${cites(part.note)}`)}</dd>`)
-      const dates = view.dates.map(date => h`<dt>${date.label}</dt>
-        <dd>${date.text}${date.hijri ? h` · ${date.hijri}` : ''}${cites(date.note)}</dd>`)
+      const parentDates = (r.x?.im as { dates?: Record<string, { note?: string }> } | undefined)?.dates
+      const dates = view.dates.map(date => {
+        const note = parentDates?.[date.key === 'born' ? 'start' : 'end']?.note
+        const conflict = note && /conflict|competing dates|the day is disputed/i.test(note)
+        const remark = date.remark?.replace(/^AH [0-9]+; /, '')
+        return h`<dt>${date.label}</dt><dd>${date.text}${date.hijri ? h` · ${date.hijri}` : ''}
+          ${remark ? h` · ${remark}` : ''}${cites(date.note)}
+          ${conflict ? h`<p>Source note from islam.museum. ${note}</p>` : ''}</dd>`
+      })
       const summary = typeof r.x?.summary === 'string' ? r.x.summary : ''
       const body = h`<p>${view.kind}</p><h1>${r.label}</h1>
         ${view.kept ? h`<p>${view.kept}</p>` : ''}
+        ${view.tie ? h`<p>${view.tie}</p>` : ''}
         ${view.desc ? h`<p>${view.desc}</p>` : ''}
+        ${view.home?.parent && view.home.url && r.cls !== 'source' ? h`<p>
+          <a href="${view.home.url}">islam.museum contributors</a> ·
+          <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+        </p>` : ''}
         ${view.account ? h`<div id="h-account">${view.account}</div>` : summary ? h`<p id="h-account">${summary}</p>` : ''}
         ${r.names?.map(n => h`<p><bdi lang="${n.lang}" dir="auto">${n.t}</bdi></p>`)}
         ${dates.length || facts.length ? h`<dl class="record-facts">${dates}${facts}</dl>` : ''}

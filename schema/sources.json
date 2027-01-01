@@ -290,6 +290,16 @@
       "url": "https://www.wikidata.org/",
       "publisher": "Wikimedia Foundation",
       "terms": "Wikidata structured data · CC0 1.0"
+    },
+    {
+      "id": "source/islam-museum",
+      "kind": "reference",
+      "label": "islam.museum",
+      "desc": "Records of islam.museum that concern Albania, as of 26 December 2026.",
+      "lic": "cc-by-sa",
+      "terms": "CC BY-SA 4.0",
+      "url": "https://islam.museum/",
+      "publisher": "islam.museum"
     }
   ]
 }
