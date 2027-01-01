@@ -9,3 +9,16 @@ The tables on PDF pages 22–23 list 33 administrative units. The tables contain
 The map on page 40 uses dashed lines for municipal boundaries and fine lines for administrative units. The colour key names 9 towns. The final column has 8 town entries under the counting method used for the annex. The map includes Dukagjin in the town key. The table gives eight explicit town labels. These names are kept with their own source.
 
 The map is a legal reference. Article 4 provides for a separate technical delineation. The site marks the county seat using the GeoNames point. The 2021 reference outline is retained as dated evidence. The county sheet and statistical tables are citation-only. The coordinate attribution is CC BY 4.0.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53193152225) passed on `adb6bf179d1f3fdf8647ce8bff42c0438e8c719c`. The county page, source links and map list passed the built-site checks. The page lists the municipalities directly in the HTML.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+248 pages, 803 files, 0.3 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
