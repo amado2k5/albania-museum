@@ -15,7 +15,7 @@
 | L-30 | Blocked by inputs or dependencies |
 | L-31 | Blocked by inputs or dependencies |
 | L-40 | Blocked by inputs or dependencies |
-| L-41 | Blocked by inputs or dependencies |
+| L-41 | [Clothing](clothing-review.md) on aa3ea20. Three object links and credit lines checked. Towns remain unknown. |
 | L-50 | Blocked by inputs or dependencies |
 | L-51 | Blocked by inputs or dependencies |
 | L-52 | Blocked by inputs or dependencies |
