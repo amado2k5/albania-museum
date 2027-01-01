@@ -2,13 +2,14 @@ import { apiPage } from '#engine/site/kit/api-page.ts'
 import { head } from '#engine/site/kit/head.ts'
 import type { Museum } from '#engine/site/kit/museum.ts'
 import { agesOfPlace, cites, sourceLine } from '#engine/site/kit/parts.ts'
-import { recordView } from '#engine/site/kit/views.ts'
+import { recordView, type RecordView } from '#engine/site/kit/views.ts'
 import { apiFileOf } from '#engine/site/lib/api-address.ts'
 import { typefaceCredits } from '#engine/site/lib/assets.ts'
 import { footLinks } from '#engine/site/lib/foot-links.ts'
 import { guides } from '#engine/site/lib/guides.ts'
 import { h, raw, type Raw } from '#engine/site/lib/html.ts'
 import type { R } from '#engine/site/lib/store.ts'
+import { rowAddress } from '#engine/site/lib/ways.ts'
 import giving from './giving.json' with { type: 'json' }
 
 const emblem = (size: number) => h`<img src="/emblem.svg" alt="" width="${size}" height="${size}">`
@@ -32,10 +33,22 @@ export default {
   firstFonts: ['Place Index Text', 'Manrope'],
   engineScripts: ['search-keys.js', 'theme.js'],
   themeColour: { dark: '#142746', light: '#E3ECD4' },
+  classIndex: { person: indexUrl('person') },
   pages(ctx) {
-    const records = [...ctx.store.byId.values()].filter(r => !r.low && r.cls !== 'media')
+    const records = [...ctx.store.byId.values()].filter(r => r.cls !== 'media')
     const ordered = records.slice().sort((a, b) => a.label.localeCompare(b.label, 'en') || a.id.localeCompare(b.id))
     const views = new Map(records.map(r => [r.url, recordView(ctx.store, r)]))
+    const dateRows = (r: R, view: RecordView, withCitations: boolean) => {
+      const parentDates = (r.x?.im as { dates?: Record<string, { note?: string }> } | undefined)?.dates
+      return view.dates.map(date => {
+        const note = parentDates?.[date.key === 'born' ? 'start' : 'end']?.note
+        const conflict = note && /conflict|competing dates|the day is disputed/i.test(note)
+        const remark = date.remark?.replace(/^AH [0-9]+; /, '')
+        return h`<dt>${date.label}</dt><dd>${date.text}${date.hijri ? h` · ${date.hijri}` : ''}
+          ${remark ? h` · ${remark}` : ''}${withCitations ? cites(date.note) : ''}
+          ${conflict ? h`<p>Source note from islam.museum. ${note}</p>` : ''}</dd>`
+      })
+    }
     const classes = [...new Set(records.map(r => r.cls))].sort()
     const counties = ordered.filter(r => r.cls === 'place' && r.kind === 'county')
     const seatIds = new Set(counties.flatMap(r => (r.rel ?? []).filter(e => e[0] === 'seat_at').map(e => e[1])))
@@ -80,6 +93,31 @@ export default {
     page('/place-index/', 'Names in the record', h`<h1>Names in the record</h1>${classLinks}${links(ordered)}`, 'index')
     for (const cls of classes) {
       const items = ordered.filter(r => r.cls === cls)
+      if (cls === 'person') {
+        const pages = new Map<string, R[]>()
+        for (const person of ctx.store.byClass.get(cls) ?? []) {
+          const url = rowAddress(ctx.store, person, indexUrl(cls))
+          const group = pages.get(url) ?? []
+          group.push(person)
+          pages.set(url, group)
+        }
+        const letters = h`<nav aria-label="Names by initial">${[...pages.keys()].map(url =>
+          h`<a href="${url}">${url.slice(indexUrl(cls).length, -1).toUpperCase()}</a>`)}</nav>`
+        page(indexUrl(cls), 'People', h`<h1>People</h1>${classLinks}${letters}${links(items)}`, 'by-name')
+        for (const [url, group] of pages) {
+          const title = 'People · ' + url.slice(indexUrl(cls).length, -1).toUpperCase()
+          page(url, title, h`<h1>${title}</h1>${letters}${group.map(person => {
+            const view = views.get(person.url)!
+            return h`<article><h2>${person.low ? person.label : link(person)}</h2>
+              <p>${view.tie}</p>${view.desc ? h`<p>${view.desc}</p>` : ''}
+              <dl class="record-facts">${dateRows(person, view, false)}</dl>
+              ${view.home?.url ? h`<p><a href="${view.home.url}">islam.museum contributors</a> ·
+                <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>` : ''}
+            </article>`
+          })}`, 'by-name')
+        }
+        continue
+      }
       const body = cls === 'place'
         ? h`<h2>Counties</h2>${links(counties)}<h2>County seats</h2>${links(seats)}
           ${settlements.length ? h`<h2>Other settlements</h2>${links(settlements)}` : ''}
@@ -126,20 +164,13 @@ export default {
         <small>${r.cls}</small> <a href="${r.url}" aria-label="${r.label}">${r.label}</a> <span dir="auto"></span></li>`)}</ul>
       <script type="module" src="/assets/place-search.js"></script>`, 'search')
     for (const r of records) {
+      if (r.low) continue
       const view = views.get(r.url)!
       const related = ordered.filter(o => o.id !== r.id && (o.src?.some(s => s.id === r.id)
         || r.rel?.some(e => e[1] === o.id) || o.rel?.some(e => e[1] === r.id)))
       const facts = view.facts.map(fact => h`<dt>${fact.label}</dt><dd>${fact.parts.map(part =>
         h`${part.href ? h`<a href="${part.href}">${part.text}</a>` : part.text}${cites(part.note)}`)}</dd>`)
-      const parentDates = (r.x?.im as { dates?: Record<string, { note?: string }> } | undefined)?.dates
-      const dates = view.dates.map(date => {
-        const note = parentDates?.[date.key === 'born' ? 'start' : 'end']?.note
-        const conflict = note && /conflict|competing dates|the day is disputed/i.test(note)
-        const remark = date.remark?.replace(/^AH [0-9]+; /, '')
-        return h`<dt>${date.label}</dt><dd>${date.text}${date.hijri ? h` · ${date.hijri}` : ''}
-          ${remark ? h` · ${remark}` : ''}${cites(date.note)}
-          ${conflict ? h`<p>Source note from islam.museum. ${note}</p>` : ''}</dd>`
-      })
+      const dates = dateRows(r, view, true)
       const summary = typeof r.x?.summary === 'string' ? r.x.summary : ''
       const body = h`<p>${view.kind}</p><h1>${r.label}</h1>
         ${view.kept ? h`<p>${view.kept}</p>` : ''}

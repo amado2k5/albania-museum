@@ -2,19 +2,19 @@
   "faces": [
     {
       "family": "Lora",
-      "file": "lora/lora-latin-400-normal.woff2",
+      "file": "lora/lora-latin-complete.ttf",
       "weight": "400",
       "style": "normal",
       "licence": "lora/LICENSE",
-      "sha256": "5b6b39f458d6b68a25050d0988bbc188bf6d596feced72ee29146c0d110d0c36"
+      "sha256": "989aaf2281cabe5e753e32714856f08a69cb689014f0e4c6f96803754106dcec"
     },
     {
       "family": "Manrope",
-      "file": "manrope/manrope-latin-400-normal.woff2",
+      "file": "manrope/manrope-latin-complete.ttf",
       "weight": "400",
       "style": "normal",
       "licence": "manrope/LICENSE",
-      "sha256": "48527c9a5efda9f88d50f10ce3d11e953f49114c488a37a3eb4521691a3a2d4f"
+      "sha256": "3a8c2b2be504202e1421cf054907e1e573a8fb0204ec7385f8f52c3a8871995e"
     },
     {
       "family": "El Messiri",
@@ -23,7 +23,8 @@
       "style": "normal",
       "licence": "el-messiri/LICENSE",
       "subsets": [
-        "arab"
+        "arab",
+        "latin"
       ],
       "sha256": "806f3ace2194bbc695b9dd508614716ecc9ff3a5ba7ad42939ac67399555db06"
     }

@@ -7,7 +7,7 @@
 @media (min-width: 1920px) { :root { font-size: 137.5%; } }
 @media (min-width: 2560px) { :root { font-size: 162.5%; } }
 @media (min-width: 3840px) { :root { font-size: 212.5%; } }
-:lang(ar) { font-family: "El Messiri", serif; }
+:lang(ar) { font-family: "El Messiri", "Place Index Text", serif; }
 body {
   margin: 0;
   background: var(--ground);
