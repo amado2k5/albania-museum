@@ -23,7 +23,7 @@
 | L-54 | Blocked by inputs or dependencies |
 | L-55 | Blocked by inputs or dependencies |
 | L-60 | Blocked by inputs or dependencies |
-| L-61 | Blocked by inputs or dependencies |
+| L-61 | [Search](search-review.md) on 805ecec. 200 queries, 138 destinations. All expected labels and routes matched. |
 | L-62 | Blocked by inputs or dependencies |
 | L-63 | Blocked by inputs or dependencies |
 | L-64 | Blocked by inputs or dependencies |
