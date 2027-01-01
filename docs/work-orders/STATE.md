@@ -2,7 +2,7 @@
 
 | Order | State |
 |---|---|
-| L-00 | Verified locally, 19 files, 141 gaps |
+| L-00 | Verified locally, 40 files, 141 queue numbers without dedicated files |
 | L-01 | Blocked by inputs or dependencies |
 | L-02 | Blocked by inputs or dependencies |
 | L-03 | Blocked by inputs or dependencies |
