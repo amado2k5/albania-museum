@@ -45,7 +45,7 @@
 | L-10k | Blocked by inputs or dependencies |
 | L-10l | Blocked by inputs or dependencies |
 | L-10m | Blocked by inputs or dependencies |
-| L-20a | Blocked by inputs or dependencies |
+| L-20a | [Berat County](berat-review.md) on 6205777. 25 units, 251 listings. Technical delineation remains open. |
 | L-20b | Blocked by inputs or dependencies |
 | L-20c | Blocked by inputs or dependencies |
 | L-20d | Blocked by inputs or dependencies |
