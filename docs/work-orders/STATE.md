@@ -24,7 +24,7 @@
 | L-55 | Blocked by inputs or dependencies |
 | L-60 | Blocked by inputs or dependencies |
 | L-61 | [Search](search-review.md) on 805ecec. 200 queries, 138 destinations. All expected labels and routes matched. |
-| L-62 | Blocked by inputs or dependencies |
+| L-62 | [Graph](graph-review.md) on 9d7cb12. 120 nodes and 16 relationships, all targets present. No records cut for capacity. |
 | L-63 | Blocked by inputs or dependencies |
 | L-64 | Blocked by inputs or dependencies |
 | L-70 | Blocked by inputs or dependencies |
