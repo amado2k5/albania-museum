@@ -1,9 +1,7 @@
 # Albania
 
-Phase A is in progress. The [study](docs/phase-a/index.html) compares Apollonia, Butrint and Durrës. The Durrës entry is for internal review pending licence verification.
+Phase A is complete. Phase B began with the [base list review](docs/work-orders/base-list-review.md). The [order state](docs/work-orders/STATE.md) tracks the remaining work.
 
-The [research queue](groundwork/gap-queue.md) has 150 subjects. Nine local files match the draft manifest by size and SHA-256. All nine have recorded licences and retrieval times. Verify the licence declarations before publication. The remaining 141 subjects have no local file. None of the nine leads establishes complete coverage of its subject.
+The [research queue](groundwork/gap-queue.md) has 150 subjects. Twelve local files match the manifest by size and SHA-256. These files are leads for further research. The remaining 138 subjects have no dedicated file. Confirm each claim against independent evidence before publication.
 
-A separate research manifest records ten files, including three Met catalogue records and sources for the religious ban. The study includes a clothing comparison. The legal frame has two draft readers and still needs independent community accounts and final review. Check archaeological claims against independent sources. Complete the source checks, editorial reviews and work orders.
-
-The [administrative study](groundwork/administration/README.md) verifies the twelve counties and their seats. Its two lists distinguish the 61 pre-transition municipalities from the 46 in Law 100/2026. The 2021 reference geometry needs a current technical comparison before use.
+The [administrative study](groundwork/administration/README.md) covers all twelve counties and their seats. The [study](docs/phase-a/index.html) also compares three archaeological sites and three garments held by the Metropolitan Museum of Art.
