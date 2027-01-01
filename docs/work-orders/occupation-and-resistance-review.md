@@ -9,3 +9,16 @@ The [telegram from Tirana](https://history.state.gov/historicaldocuments/frus193
 The agency account distinguishes the withdrawal from Tirana on 17 November 1944 from the overnight withdrawal from Shkodër on 28–29 November and the entry of partisans on 29 November. Its next paragraph attributes the designation of Liberation Day to the postwar period. The closing date follows the reported entry into Shkodër.
 
 The independent reader checked seven dated statements and six source locators against the original pages. The final text gives the day of the occupation explicitly and names the source of the closing date. Questions 60–62 remain open for the route of exile, the operational record of the campaigns and the national transfer of power.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53214692190) passed on `3423267a4a3f9ecac5415cb1bae690fa67d9a266`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+265 pages, 881 files, 0.6 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
