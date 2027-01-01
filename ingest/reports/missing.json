@@ -27,28 +27,28 @@
    "no_second_source": 0
   },
   "person": {
-   "records": 12,
-   "no_date": 0,
+   "records": 13,
+   "no_date": 1,
    "no_place": 12,
-   "no_picture": 12,
+   "no_picture": 13,
    "no_licence": 0,
    "no_second_source": 0
   },
   "place": {
-   "records": 115,
-   "no_date": 115,
+   "records": 116,
+   "no_date": 116,
    "no_place": 0,
-   "no_picture": 115,
+   "no_picture": 116,
    "no_licence": 0,
    "no_second_source": 0
   },
   "source": {
-   "records": 74,
-   "no_date": 74,
-   "no_place": 74,
-   "no_picture": 74,
+   "records": 79,
+   "no_date": 79,
+   "no_place": 79,
+   "no_picture": 79,
    "no_licence": 0,
-   "no_second_source": 74
+   "no_second_source": 79
   }
  }
 }

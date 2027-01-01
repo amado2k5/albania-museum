@@ -1,0 +1,179 @@
+{
+  "v": 1,
+  "about": "The three verified Met garment records with the catalogue credit lines and the country of manufacture.",
+  "by": "Codex",
+  "model": "GPT-6",
+  "records": [
+    {
+      "id": "object/met-159200",
+      "kind": "clothing",
+      "label": "Silk and metal coat",
+      "desc": "The Metropolitan Museum of Art records this coat as made in Albania.",
+      "rel": [
+        [
+          "held_by",
+          "holder/metropolitan-museum-of-art"
+        ]
+      ],
+      "facts": [
+        {
+          "k": "Catalogue title",
+          "v": "Coat",
+          "s": 0
+        },
+        {
+          "k": "Date",
+          "v": "fourth quarter 19th century",
+          "s": 0
+        },
+        {
+          "k": "Materials",
+          "v": "silk, metal",
+          "s": 0
+        },
+        {
+          "k": "Made in",
+          "v": "Albania",
+          "s": 0
+        },
+        {
+          "k": "Accession number",
+          "v": "2009.300.646",
+          "s": 0
+        },
+        {
+          "k": "Catalogue credit",
+          "v": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Mrs. Van S. Merle-Smith, 1933",
+          "s": 0
+        }
+      ],
+      "x": {
+        "summary": "The catalogue dates this garment to the last quarter of the nineteenth century."
+      },
+      "src": [
+        {
+          "id": "source/al-met-159200",
+          "label": "Metropolitan Museum of Art · Coat · 2009.300.646",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/159200",
+          "loc": "Object 159200 · title, date, medium, place of manufacture, accession number, repository and credit line",
+          "line": "met/met-159200.json"
+        }
+      ],
+      "tie": "The catalogue gives Albania as the place of manufacture."
+    },
+    {
+      "id": "object/met-159203",
+      "kind": "clothing",
+      "label": "Cotton, silk and metal ensemble",
+      "desc": "The Metropolitan Museum of Art records this ensemble as made in Albania.",
+      "rel": [
+        [
+          "held_by",
+          "holder/metropolitan-museum-of-art"
+        ]
+      ],
+      "facts": [
+        {
+          "k": "Catalogue title",
+          "v": "Ensemble",
+          "s": 0
+        },
+        {
+          "k": "Date",
+          "v": "fourth quarter 19th century",
+          "s": 0
+        },
+        {
+          "k": "Materials",
+          "v": "cotton, silk, metal",
+          "s": 0
+        },
+        {
+          "k": "Made in",
+          "v": "Albania",
+          "s": 0
+        },
+        {
+          "k": "Accession number",
+          "v": "2009.300.649a, b",
+          "s": 0
+        },
+        {
+          "k": "Catalogue credit",
+          "v": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Mrs. Alfred T. White, 1934",
+          "s": 0
+        }
+      ],
+      "x": {
+        "summary": "The catalogue dates this garment to the last quarter of the nineteenth century."
+      },
+      "src": [
+        {
+          "id": "source/al-met-159203",
+          "label": "Metropolitan Museum of Art · Ensemble · 2009.300.649a, b",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/159203",
+          "loc": "Object 159203 · title, date, medium, place of manufacture, accession number, repository and credit line",
+          "line": "met/met-159203.json"
+        }
+      ],
+      "tie": "The catalogue gives Albania as the place of manufacture."
+    },
+    {
+      "id": "object/met-159205",
+      "kind": "clothing",
+      "label": "Silk, wool and metal ensemble",
+      "desc": "The Metropolitan Museum of Art records this ensemble as made in Albania.",
+      "rel": [
+        [
+          "held_by",
+          "holder/metropolitan-museum-of-art"
+        ]
+      ],
+      "facts": [
+        {
+          "k": "Catalogue title",
+          "v": "Ensemble",
+          "s": 0
+        },
+        {
+          "k": "Date",
+          "v": "1900–1910",
+          "s": 0
+        },
+        {
+          "k": "Materials",
+          "v": "silk, wool, metal",
+          "s": 0
+        },
+        {
+          "k": "Made in",
+          "v": "Albania",
+          "s": 0
+        },
+        {
+          "k": "Accession number",
+          "v": "2009.300.650a–d",
+          "s": 0
+        },
+        {
+          "k": "Catalogue credit",
+          "v": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Museum Expedition 1921, Robert B. Woodward Memorial Fund, 1934",
+          "s": 0
+        }
+      ],
+      "x": {
+        "summary": "The catalogue dates this garment to 1900–1910."
+      },
+      "src": [
+        {
+          "id": "source/al-met-159205",
+          "label": "Metropolitan Museum of Art · Ensemble · 2009.300.650a–d",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/159205",
+          "loc": "Object 159205 · title, date, medium, place of manufacture, accession number, repository and credit line",
+          "line": "met/met-159205.json"
+        }
+      ],
+      "tie": "The catalogue gives Albania as the place of manufacture."
+    }
+  ]
+}

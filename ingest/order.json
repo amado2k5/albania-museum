@@ -10,6 +10,12 @@
       "name": "im",
       "run": "im",
       "stage": "im"
+    },
+    {
+      "name": "met-garments",
+      "run": "selected",
+      "stage": "objects",
+      "list": "met-garments"
     }
   ]
 }
