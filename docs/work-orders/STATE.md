@@ -36,7 +36,7 @@
 | L-10b | Blocked by inputs or dependencies |
 | L-10c | [Adriatic cities](adriatic-review.md) on e001e97. Six sources and six linked records. Exact construction year open. |
 | L-10d | Blocked by inputs or dependencies |
-| L-10e | Blocked by inputs or dependencies |
+| L-10e | [Medieval Albania](medieval-albania-review.md) on 7a1e7bc. 5 facts, 3 citations, two city links. Shkodër’s transfer date remains open. |
 | L-10f | Blocked by inputs or dependencies |
 | L-10g | [The national revival](national-revival-review.md) on 8280b46. Four people, four references. The history of local schools remains open. |
 | L-10h | Blocked by inputs or dependencies |
