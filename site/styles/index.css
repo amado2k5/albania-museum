@@ -131,7 +131,7 @@ form div { display: flex; flex-wrap: wrap; gap: .8rem; }
   main { padding-block: .35rem; }
   h1 { font-size: 1.7rem; margin-block: .55rem; }
   .mast { gap: .3rem; }
-  .phone-menu, .wide-menu { margin-block-start: .35rem; }
+  .phone-menu { margin-block-start: .8rem; }
 }
 
 .map .seat-berat { left: 48.81%; top: 54.90%; }
