@@ -3,7 +3,7 @@
 | Order | State |
 |---|---|
 | L-00 | Verified locally, 40 files, 141 queue numbers without dedicated files |
-| L-01 | Blocked by inputs or dependencies |
+| L-01 | [Base list review](base-list-review.md) on c69cfa1. 12 counties, 19 sources, 3 collection links, 1 chapter. All 43 source checks passed. |
 | L-02 | Blocked by inputs or dependencies |
 | L-03 | Blocked by inputs or dependencies |
 | L-04 | Blocked by inputs or dependencies |
