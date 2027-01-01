@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "albania",
- "rev": "9dea145269f728b5",
+ "rev": "476bed79cd2eb861",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,9 +11,9 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 206,
- "nodes": 119,
- "relationships": 15,
+ "records": 213,
+ "nodes": 120,
+ "relationships": 16,
  "used_percent": {
   "nodes": 0.06,
   "relationships": 0
@@ -21,25 +21,26 @@
  "labels": {
   "Holder": 1,
   "Object": 3,
-  "Place": 115
+  "Place": 116
  },
  "types": {
   "HELD_BY": 3,
+  "RELATED_TO": 1,
   "SEAT_AT": 12
  },
  "steps": [
   {
    "name": "Study records",
-   "records": 119,
-   "loaded": 119,
+   "records": 120,
+   "loaded": 120,
    "left_out": 0
   }
  ],
  "left_out": {
   "never": {
-   "source": 74
+   "source": 79
   },
-  "no_step": 13,
+  "no_step": 14,
   "cut": 0,
   "cut_by": null,
   "relationships": 0

@@ -109,8 +109,12 @@ export default {
           page(url, title, h`<h1>${title}</h1>${letters}${group.map(person => {
             const view = views.get(person.url)!
             return h`<article><h2>${person.low ? person.label : link(person)}</h2>
-              <p>${view.tie}</p>${view.desc ? h`<p>${view.desc}</p>` : ''}
-              <dl class="record-facts">${dateRows(person, view, false)}</dl>
+              ${view.tie ? h`<p>${view.tie}</p>` : ''}${view.desc ? h`<p>${view.desc}</p>` : ''}
+              ${view.dates.length ? h`<dl class="record-facts">${dateRows(person, view, false)}</dl>` : ''}
+              ${!view.home && view.facts.length ? h`<dl class="record-facts">${view.facts.map(fact =>
+                h`<dt>${fact.label}</dt><dd>${fact.parts.map(part => part.text)}</dd>`)}</dl>` : ''}
+              ${!view.home && view.sources.length ? h`<p>Sources ${view.sources.map(source =>
+                h`<a href="${source.url ?? source.href}">${source.label}</a> `)} </p>` : ''}
               ${view.home?.url ? h`<p><a href="${view.home.url}">islam.museum contributors</a> ·
                 <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>` : ''}
             </article>`
