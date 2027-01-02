@@ -31,3 +31,16 @@ The following SHA-256 values identify local images in the parent directory.
 | justice-lushnje.png | 7852933dd8cf96e653c936e996999566af990ccd64e96f7a65e7010cae822d25 |
 | frus-1920-albania.png | cb33c12291489fd26b6f4ab3ee2495281cb857b5185935e2da445da5b46c7d9c |
 | frus-1920-date.png | f30f4446c36c5bab8bf05248047c0d42cd596f7745f9bf7eb76acdecc6533942 |
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53222836191) passed on `f0f98f7aaf5a79a66572491bb242dc93cab00a34`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+276 pages, 922 files, 0.5 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
