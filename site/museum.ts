@@ -80,9 +80,11 @@ export default {
     const page = (url: string, title: string, body: Raw, family: string) => {
       ctx.page(url, pageHtml(url, title, body), { family })
     }
-    ctx.notFound(pageHtml('/404.html', 'Page unavailable', h`<h1>Page unavailable</h1><a href="/">Return to the place list</a>`))
+    ctx.notFound(pageHtml('/404.html', 'Page unavailable', h`<h1>Page unavailable</h1><a href="/place-index/place/">Return to the place list</a>`))
     page('/', 'The Place Index', h`<h1>The Place Index</h1>
       <p>Read the evidence for a place, a date or a garment.</p>
+      ${entry('Apollonia', h`<p>Begin with the odeon and portico near Fier. Follow the city's later buildings, then compare the monuments of Butrint.</p>
+        <a href="/place/apollonia/">Read the entry</a> · <a href="/place/butrint/">Compare with Butrint</a> · <a href="/place/durres-amphitheatre/">Visit the Durrës amphitheatre</a>`)}
       ${entry('Counties', h`<p>Follow a county to its seat. Compare the municipal lists and check the source of each name.</p>
         <a href="/place-index/place/">By place</a> · <a href="/map/">Map of county seats</a>`)}
       ${entry('Clothing', h`<p>The Metropolitan Museum of Art catalogues garments from Albania. Its entries name the country without identifying a town.</p>
@@ -132,6 +134,7 @@ export default {
     page('/city-histories/', 'City histories', h`<h1>City histories</h1>
       <p>Read the administrative record of a county seat and the evidence for its location.</p>
       <ul>${seats.map(r => h`<li><a href="${cityUrl(r)}">${r.label}</a></li>`)}</ul>
+      <h2>Archaeological sites</h2>${links(sites.filter(r => r.kind === 'ancient-city' || r.kind === 'site'))}
       <h2>Administrative changes</h2>${links(ctx.records('period').filter(r => r.kind === 'chapter'))}
       <h2>Historical periods</h2>${links(ctx.records('period').filter(r => r.kind === 'period'))}`, 'city-index')
     for (const seat of seats) {
@@ -199,7 +202,7 @@ export default {
         ${comparison ? h`<p>Compare this site with ${link(comparison)}.</p>` : ''}
         ${related.length ? h`<h2>Related records</h2>${links(related)}` : ''}
         ${view.sources.length ? h`<h2>Sources</h2><ol class="references">${view.sources.map(sourceLine)}</ol>` : ''}
-        <p><a href="${indexUrl(r.cls)}">Index · ${r.cls}</a> · <a href="/">Return to the place list</a></p>`
+        <p><a href="${indexUrl(r.cls)}">Index · ${r.cls}</a> · <a href="/place-index/place/">Return to the place list</a></p>`
       page(r.url, r.label, body, r.cls === 'period' ? 'age' : 'record')
     }
     page('/about/', 'About The Place Index', about('About The Place Index', h`
