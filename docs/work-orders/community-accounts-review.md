@@ -27,3 +27,16 @@ The Vatican article months come from their URLs. The publication dates of the WC
 The second reader checked the nine new captures and the four earlier Tomorr captures. The WCC report describes the bell in the reporter’s voice. The final wording attributes the anecdote to the publication. The sources are cited using original summaries.
 
 The approved screening command reported zero matching Wikidata identifiers. The editorial review checked the accounts, source titles and links for protected material.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53230279159) passed on `1455784f8cf8616ab702277e592b638bd6cb897d`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+293 pages, 976 files, 0.5 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
