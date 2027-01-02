@@ -32,3 +32,16 @@ The six checked captures are in the local evidence store. The table uses PDF pag
 
 
 A second reader confirmed the seven facts, six Library of Congress pages, three remaining sources and the dates of both political milestones. The account of release by mid-1991 belongs to the study. The 1967 and 1976 official gazettes and individual prison records remain open. The record distinguishes decree, constitution and reported reopening dates. The election is a closing milestone.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53221702055) passed on `660f7a1cdcf9984060ea42a757e505f78b2ce356`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+275 pages, 916 files, 0.4 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
