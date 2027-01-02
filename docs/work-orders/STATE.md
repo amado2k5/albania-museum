@@ -44,7 +44,7 @@
 | L-10j | [Occupation and resistance](occupation-and-resistance-review.md) on 2ed3eec. Two sources, two city links. Casualty totals remain open. |
 | L-10k | [Communist rule](communist-rule-review.md) on 6d33944. 7 facts, 4 citations, two city links. Original gazettes remain open. |
 | L-10l | [Political transition](political-transition-review.md) on 8cd900f. 2 facts, 3 citations, Migration flows remain open. |
-| L-10m | Blocked by inputs or dependencies |
+| L-10m | [Contemporary Albania](contemporary-albania-review.md) on 559cf17. 4 facts, 2 citations, Later appeals and negotiations remain open. |
 | L-20a | [Berat County](berat-review.md) on 6205777. 25 units, 251 listings. Technical delineation remains open. |
 | L-20b | [Dibër County](diber-review.md) on 684d4ea. 35 units, 286 listings. Technical delineation remains open. |
 | L-20c | [Durrës County](durres-review.md) on fb06fdc. 16 units, 119 listings. Technical delineation remains open. |

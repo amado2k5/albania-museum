@@ -600,6 +600,26 @@
       "lic": "read-only",
       "desc": "Greece total · printed and PDF p. 9 · Population with foreign citizenship · Albania row, 2021 and 2011 columns",
       "terms": "Citation only. The museum uses original prose and excludes illustrations and third-party material."
+    },
+    {
+      "id": "source/al-ec-imo-phase-ii",
+      "label": "European Commission · International Monitoring Operation, Phase II",
+      "url": "https://enlargement.ec.europa.eu/system/files/2021-10/AL%20IPA%202020%20International%20Monitoring%20Operation%20%28IMO%29%20Phase%20II.pdf#page=4",
+      "publisher": "European Commission",
+      "desc": "PDF p. 4, section 1, Rationale Problem and Stakeholder Analysis · opening three paragraphs",
+      "kind": "document",
+      "lic": "read-only",
+      "terms": "Citation only. The museum uses original prose and credits the European Commission."
+    },
+    {
+      "id": "source/al-ec-report-2025",
+      "label": "European Commission · Albania 2025 Report",
+      "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf#page=4",
+      "publisher": "European Commission",
+      "desc": "SWD(2025) 750 final · PDF p. 1, title page · p. 4, section 1.1 and footnote 1 · p. 6, Chapter 23, Functioning of the judiciary",
+      "kind": "document",
+      "lic": "read-only",
+      "terms": "Citation only. The museum uses original prose and credits the European Commission."
     }
   ]
 }
