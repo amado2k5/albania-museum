@@ -24,6 +24,27 @@ const link = (r: R) => h`<a href="${r.url}">${r.label}</a>`
 const links = (records: R[]) => h`<ul>${records.map(r => h`<li>${link(r)}</li>`)}</ul>`
 const cityUrl = (r: R) => '/city-histories/' + r.slug + '/'
 const indexUrl = (cls: string) => '/place-index/' + cls + '/'
+const framed = ({ frame, quiet }: RecordView) => {
+  if (!frame || !quiet) return ''
+  return h`
+    <section aria-labelledby="h-account">
+      <h2 id="h-account">${frame.core.title}</h2>
+      ${frame.core.text}
+    </section>
+    <section aria-labelledby="h-views">
+      <h2 id="h-views">${frame.accounts.title}</h2>
+      <p>${quiet.order}</p>
+      ${frame.accounts.list.map(account => h`
+        <section><h3>${account.label}</h3>${account.text}</section>`)}
+    </section>
+    ${frame.after ?? ''}
+    ${frame.written}`
+}
+const wayOut = (quiet: RecordView['quiet']) => {
+  if (!quiet) return ''
+  const { wayOut: exit, verdict } = quiet
+  return h`<p>${verdict}</p><p>${exit.text} <a href="${exit.href}">${exit.label}</a></p>`
+}
 const entry = (title: string, body: Raw) => h`<article class="entry-row"><h2>${title}</h2><div class="entry">${body}</div></article>`
 const about = (title: string, body: Raw) => h`<h1>${title}</h1><div class="service">
   <div class="service-mark">${emblem(144)}</div><div class="entry">${body}</div></div>`
@@ -70,7 +91,7 @@ export default {
           <details class="phone-menu"><summary>Menu</summary><nav aria-label="Phone menu">${brand(32)}${explore}${services}</nav></details>
           <nav class="wide-menu" aria-label="Explore">${explore}${services}</nav>
         </header>
-        <main id="main" tabindex="-1">${body}${data ? h`<p><a href="${data}" type="application/json">Record data (JSON)</a></p>` : ''}</main>
+        <main id="main" tabindex="-1"${view?.quiet ? raw(` data-tone="${view.quiet.tone}"`) : ''}>${body}${data ? h`<p><a href="${data}" type="application/json">Record data (JSON)</a></p>` : ''}${wayOut(view?.quiet)}</main>
         <footer class="site-foot">${emblem(32)}<nav aria-label="Reader services">${services}
           <a href="/about/method/">How the index was made</a><a href="/about/privacy/">Privacy</a>
           <a href="/about/licences/">Licences</a></nav><ul>${raw(footLinks())}</ul></footer>
@@ -191,6 +212,7 @@ export default {
           <a href="${view.home.url}">islam.museum contributors</a> ·
           <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
         </p>` : ''}
+        ${framed(view)}
         ${view.account ? h`<div id="h-account">${view.account}</div>` : summary ? h`<p id="h-account">${summary}</p>` : ''}
         ${r.names?.map(n => h`<p><bdi lang="${n.lang}" dir="auto">${n.t}</bdi></p>`)}
         ${dates.length || facts.length ? h`<dl class="record-facts">${dates}${facts}</dl>` : ''}

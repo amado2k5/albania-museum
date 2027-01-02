@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "reviewed": [
+    {
+      "id": "topic/paris-1919",
+      "reader": "GPT-6, reader A",
+      "date": "2027-01-02",
+      "saw": "25186c90e8c5a39052b1d9d4d8df16be4b7dad09c7ef7bd331a759d015f603d2",
+      "answers": {
+        "left_out": "nothing-serious",
+        "labels": "right-and-in-order",
+        "own_voice": "none",
+        "hard_block": "no-organisation",
+        "pictures": "no-picture"
+      },
+      "note": "Both readers checked the full page against the two conference records. Volume III, document 58, pp. 856, 860–861 covers the date, the Greek claim, flight, language, the schools and the line. Volume IV, document 6, pp. 99, 104 and 113–116 covers the date, referral, Albanian account, quoted correspondent, southern claim and its limits. The readings used the saved Chrome captures, including the school and Kolonia passages. The page compares the two proposals in February 1919.",
+      "second": {
+        "reader": "GPT-6, reader B",
+        "date": "2027-01-02"
+      }
+    }
+  ]
+}
