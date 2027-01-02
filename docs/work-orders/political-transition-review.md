@@ -12,3 +12,16 @@ The census snapshots cannot establish migration flows, nationality at birth or t
 
 
 The three works supply citations only. The visitor text uses original summaries.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53224899233) passed on `3e54143bf5c959be539522457211b06341af8ba3`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+281 pages, 941 files, 0.3 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
