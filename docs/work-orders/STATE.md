@@ -42,7 +42,7 @@
 | L-10h | Blocked by inputs or dependencies |
 | L-10i | [Interwar Albania](interwar-albania-review.md) on a5ade6b. Four sources and a Tirana link. Other diplomatic missions remain open. |
 | L-10j | [Occupation and resistance](occupation-and-resistance-review.md) on 2ed3eec. Two sources, two city links. Casualty totals remain open. |
-| L-10k | Blocked by inputs or dependencies |
+| L-10k | [Communist rule](communist-rule-review.md) on 6d33944. 7 facts, 4 citations, two city links. Original gazettes remain open. |
 | L-10l | Blocked by inputs or dependencies |
 | L-10m | Blocked by inputs or dependencies |
 | L-20a | [Berat County](berat-review.md) on 6205777. 25 units, 251 listings. Technical delineation remains open. |
