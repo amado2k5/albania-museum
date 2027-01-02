@@ -37,7 +37,7 @@
 | L-10c | [Adriatic cities](adriatic-review.md) on e001e97. Six sources and six linked records. Exact construction year open. |
 | L-10d | Blocked by inputs or dependencies |
 | L-10e | [Medieval Albania](medieval-albania-review.md) on 7a1e7bc. 5 facts, 3 citations, two city links. Shkodër’s transfer date remains open. |
-| L-10f | Blocked by inputs or dependencies |
+| L-10f | [Ottoman government](ottoman-government-review.md) on 6a33e0d. 6 facts, 2 citations, eight city links and one biography. Original inscriptions and register entries remain open. |
 | L-10g | [The national revival](national-revival-review.md) on 8280b46. Four people, four references. The history of local schools remains open. |
 | L-10h | Blocked by inputs or dependencies |
 | L-10i | [Interwar Albania](interwar-albania-review.md) on a5ade6b. Four sources and a Tirana link. Other diplomatic missions remain open. |
