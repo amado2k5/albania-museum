@@ -24,3 +24,16 @@ The four saved images are in the parent folder. Their SHA-256 values identify th
 
 
 The two works supply citations only. The visitor text uses original summaries.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53227320000) passed on `6053e4b5065fc4f024fc2dba107664a2233ade50`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+284 pages, 953 files, 0.8 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
