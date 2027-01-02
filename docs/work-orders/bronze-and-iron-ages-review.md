@@ -20,3 +20,16 @@ Starting revision `07c1c02b16f8692b49e80857ac72e55c6f61e226`. L-09 is complete. 
 
 
 The two works supply citations only. The visitor text uses original summaries.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53224153748) passed on `746f344752ac0d23b174142517e6f9df3e7328e1`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+279 pages, 936 files, 0.4 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
