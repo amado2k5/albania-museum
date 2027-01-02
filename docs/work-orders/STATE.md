@@ -17,7 +17,7 @@
 | L-40 | [City histories](city-histories-review.md) on 8c01dc6. Two city accounts, three site routes. Durrës study rights remain open. |
 | L-41 | [Clothing](clothing-review.md) on aa3ea20. Three object links and credit lines checked. Towns remain unknown. |
 | L-50 | Blocked by inputs or dependencies |
-| L-51 | Blocked by inputs or dependencies |
+| L-51 | [Two proposed frontiers](paris-1919-review.md) on cb9fb51. Two dated positions, 14 citations, two readers. No modern boundary drawn. |
 | L-52 | Blocked by inputs or dependencies |
 | L-53 | [Community accounts](community-accounts-review.md) on 36f33c5. 10 facts, 10 citations, Five place links. Melan’s foundation year remains open. |
 | L-54 | [Mount Tomorr](mount-tomorr-review.md) on 6d453d4. Two accounts from one institution. The memorial and pilgrimage are described separately. |
