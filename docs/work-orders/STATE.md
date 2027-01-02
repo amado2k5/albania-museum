@@ -19,7 +19,7 @@
 | L-50 | Blocked by inputs or dependencies |
 | L-51 | Blocked by inputs or dependencies |
 | L-52 | Blocked by inputs or dependencies |
-| L-53 | Blocked by inputs or dependencies |
+| L-53 | [Community accounts](community-accounts-review.md) on 36f33c5. 10 facts, 10 citations, Five place links. Melan’s foundation year remains open. |
 | L-54 | [Mount Tomorr](mount-tomorr-review.md) on 6d453d4. Two accounts from one institution. The memorial and pilgrimage are described separately. |
 | L-55 | Blocked by inputs or dependencies |
 | L-60 | Blocked by inputs or dependencies |
