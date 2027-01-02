@@ -39,7 +39,7 @@
 | L-10e | [Medieval Albania](medieval-albania-review.md) on 7a1e7bc. 5 facts, 3 citations, two city links. Shkodër’s transfer date remains open. |
 | L-10f | [Ottoman government](ottoman-government-review.md) on 6a33e0d. 6 facts, 2 citations, eight city links and one biography. Original inscriptions and register entries remain open. |
 | L-10g | [The national revival](national-revival-review.md) on 8280b46. Four people, four references. The history of local schools remains open. |
-| L-10h | Blocked by inputs or dependencies |
+| L-10h | [Independence and war](independence-and-war-review.md) on 81b3aea. Four links. Wartime food supplies remain open. |
 | L-10i | [Interwar Albania](interwar-albania-review.md) on a5ade6b. Four sources and a Tirana link. Other diplomatic missions remain open. |
 | L-10j | [Occupation and resistance](occupation-and-resistance-review.md) on 2ed3eec. Two sources, two city links. Casualty totals remain open. |
 | L-10k | [Communist rule](communist-rule-review.md) on 6d33944. 7 facts, 4 citations, two city links. Original gazettes remain open. |
