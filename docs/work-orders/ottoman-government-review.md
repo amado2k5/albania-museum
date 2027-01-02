@@ -24,3 +24,16 @@ The local community history covers later reopenings of the Lead and Et’hem Bey
 
 
 The medieval review uses 1501 for the Ottoman capture of Durrës. Meksi gives 17 August on printed p. 167. The [municipal history](https://durres.gov.al/cfare-te-vizitosh-ne-durres/) gives 13 August. The two works supply citations only. The visitor text uses original summaries.
+
+## Validation
+
+[GitHub validation](https://github.com/amado2k5/albania-museum/actions/runs/53220372967) passed on `37f1d0741e506d7dfc87e6fc915732832140c9b1`. The build and accessibility checks passed.
+
+```text
+node .engine/bin/museum.ts check
+All 43 checks passed.
+node .engine/bin/museum.ts build
+273 pages, 909 files, 0.8 s
+node .engine/bin/museum.ts check:built
+All 21 checks passed.
+```
