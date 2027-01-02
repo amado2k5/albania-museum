@@ -33,7 +33,7 @@
 | L-80 | Blocked by inputs or dependencies |
 | L-81 | Blocked by inputs or dependencies |
 | L-10a | [Early settlement](early-settlement-review.md) on 17bb329. Two dated examples and two sources. The intervening interval remains open. |
-| L-10b | Blocked by inputs or dependencies |
+| L-10b | [Bronze and Iron Ages](bronze-and-iron-ages-review.md) on 07c1c02. 4 facts, 2 citations, two place links. The Sofraçan chronology remains open. |
 | L-10c | [Adriatic cities](adriatic-review.md) on e001e97. Six sources and six linked records. Exact construction year open. |
 | L-10d | Blocked by inputs or dependencies |
 | L-10e | [Medieval Albania](medieval-albania-review.md) on 7a1e7bc. 5 facts, 3 citations, two city links. Shkodër’s transfer date remains open. |
